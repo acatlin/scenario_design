@@ -34,17 +34,19 @@ Everything linked was opened and read in the first week of December 2026. The li
 
 Use the `experiencematters.wordpress.com` addresses. The `experiencematters.blog` domain fails its certificate check.
 
+**No Forrester account is available.** If a Forrester page needs a login, skip it. Press releases, blog posts and podcast notes are public and are linked below. Report pages show a short summary and then ask for a client login: they are listed by title with no link, and nothing on the site links to them.
+
 ### Forrester since
 
 - [Article: Megan Burns, "6 Disciplines for Reaching Customer Experience Maturity", UX Magazine, 1 October 2011](https://uxmag.com/articles/6-disciplines-for-reaching-customer-experience-maturity)
   Use for: customer understanding as a named discipline; the bank that nearly built for the wrong phone. The same six disciplines organise the book _Outside In_ (Manning and Bodine, 2012).
-- US Customer Experience Index: [2022 post](https://www.forrester.com/blogs/us-customer-experience-index-2022/) (72.0 to 71.3), [2024 podcast notes](https://www.forrester.com/what-it-means/ep377-cx-index-low-point) (69.3, and the three dimensions), [2025 data snapshot summary](https://www.forrester.com/report/average-us-cx-index-performance-falls-for-fourth-consecutive-year/RES186162) (68.3), [2026 post](https://www.forrester.com/blogs/emotion-leads-cx-quality-rebound-in-the-us/) (first rise since 2021, no figure given)
-  Use for: effectiveness, ease and emotion as the current form of the three counts, and the point that four years of new technology did not improve how customers rate their experience. The 2025 blog post gives no score; cite the report summary. A 2023 figure is not stated on any public page found.
+- US Customer Experience Index: [2022 post](https://www.forrester.com/blogs/us-customer-experience-index-2022/) (72.0 to 71.3), [2024 podcast notes](https://www.forrester.com/what-it-means/ep377-cx-index-low-point) (69.3, and the three dimensions), [2025 post](https://www.forrester.com/blogs/cx-index-2025-results/) (a fourth yearly fall, no figure given), [2026 post](https://www.forrester.com/blogs/emotion-leads-cx-quality-rebound-in-the-us/) (first rise since 2021, no figure given). The 2025 average, 68.3, is stated only in the public summary of the client report _Average US CX Index Performance Falls For Fourth Consecutive Year_ (8 September 2025, RES186162): cite it by title, with no link.
+  Use for: effectiveness, ease and emotion as the current form of the three counts, and the point that four years of new technology did not improve how customers rate their experience. A 2023 figure is not stated on any public page found.
 - [Blog: Bhawalkar and Chee-Read, "Build Effective Personas To Drive Empathy", 5 March 2025](https://www.forrester.com/blogs/build-effective-personas-to-drive-empathy)
   Use for: personas rest on research; assumption-based ones never inform decisions; segments versus personas.
-- [Report summary: "What Journeys Really Are", 24 January 2024](https://www.forrester.com/report/what-journeys-really-are-customers-paths-and-perceptions-as-they-pursue-a/RES180423)
+- Report (client login needed; public summary only, not linked): "What Journeys Really Are", Joana de Quintanilha and Maxie Schmidt, 24 January 2024, RES180423
   Use for: a journey ends only when the customer has accomplished the goal.
-- [Report summary: "From Fragmented To Focused", 7 January 2026](https://www.forrester.com/report/from-fragmented-to-focused-aligning-teams-around-a-shared-ideal-customer-profile/RES190400) and [Nora Conklin, 14 March 2023](https://www.forrester.com/blogs/start-with-customer-insights-to-determine-your-highest-fit-opportunities)
+- Report (client login needed; public summary only, not linked): "From Fragmented To Focused: Aligning Teams Around A Shared Ideal Customer Profile", 7 January 2026, RES190400; and [Nora Conklin's post of 14 March 2023](https://www.forrester.com/blogs/start-with-customer-insights-to-determine-your-highest-fit-opportunities)
   Use for: the ideal customer profile as best-fit accounts likely to buy, and its limit.
 - [Blog: Winters and Conard, "The Real Promise Of Synthetic Personas Is Better Activation", 19 August 2026](https://www.forrester.com/blogs/the-real-promise-of-synthetic-personas-is-better-activation/)
   Use for: Forrester's position that a model-played persona extends research and cannot replace it.
