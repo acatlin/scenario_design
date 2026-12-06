@@ -1,0 +1,13 @@
+id,name,price,restock_cost,supplier,lead_time_days,min_order_units,pack_size
+LAV,Lavender soap,9.00,1.40,Fenwold Oils,14,48,12
+OAT,Oat and honey soap,9.00,1.30,Fenwold Oils,14,48,12
+CHA,Charcoal soap,9.00,1.40,Fenwold Oils,14,48,12
+ROS,Rose clay soap,10.00,1.70,Fenwold Oils,14,48,12
+CIT,Lemon poppy soap,9.00,1.30,Fenwold Oils,14,48,12
+GOA,Goat milk soap,10.00,2.00,Brookhay Dairy,7,24,12
+SHA,Rosemary shampoo bar,12.00,2.10,Fenwold Oils,14,36,12
+SHV,Shaving soap tin,14.00,2.60,Pellow Tins,21,48,24
+DSH,Wooden soap dish,12.00,3.20,Carrick Woodworks,21,20,10
+GFT,Gift box of 3 soaps,26.00,4.50,Foldwell Boxes,7,24,12
+WIN,Winter spice soap,10.00,1.50,Fenwold Oils,14,24,12
+SEA,Sea salt soap,9.00,1.30,Fenwold Oils,10,48,12

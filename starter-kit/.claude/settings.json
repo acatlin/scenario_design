@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/check.py)",
+      "Bash(python scripts/check.py *)",
+      "Bash(python3 scripts/check.py)",
+      "Bash(python3 scripts/check.py *)",
+      "Bash(python a2-right-customers-and-fit/verify.py)",
+      "Bash(python a2-right-customers-and-fit/verify.py *)",
+      "Bash(python3 a2-right-customers-and-fit/verify.py)",
+      "Bash(python3 a2-right-customers-and-fit/verify.py *)",
+      "Bash(python a3-build-for-the-scenario/run_scenarios.py)",
+      "Bash(python a3-build-for-the-scenario/run_scenarios.py *)",
+      "Bash(python3 a3-build-for-the-scenario/run_scenarios.py)",
+      "Bash(python3 a3-build-for-the-scenario/run_scenarios.py *)",
+      "PowerShell(python scripts/check.py)",
+      "PowerShell(python scripts/check.py *)",
+      "PowerShell(python a2-right-customers-and-fit/verify.py)",
+      "PowerShell(python a2-right-customers-and-fit/verify.py *)",
+      "PowerShell(python a3-build-for-the-scenario/run_scenarios.py)",
+      "PowerShell(python a3-build-for-the-scenario/run_scenarios.py *)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "PowerShell(git push *)"
+    ]
+  }
+}

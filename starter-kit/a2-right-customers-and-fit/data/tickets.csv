@@ -1,0 +1,288 @@
+ticket_id,account_id,week,text
+T0001,A0023,1,"Hello, please cancel my subscription at the end of the month. The numbers are nice but I still have to work out what to order myself every Sunday."
+T0002,A0070,1,Just wanted to say the weekly email is a nice little treat on a Sunday. - Isla
+T0003,A0073,1,"Hey, dashboard won't load on my phone, just a spinning circle."
+T0004,A0088,1,Can you cancel at the end of this month? It's been fun but I don't sell enough to need it.
+T0005,A0105,1,Feature request: a plain list of what to reorder this week. That's really the only reason I open the app. I usually look on Sunday evening on my phone. Many thanks
+T0006,A0112,1,"Hi there, timestamps in the export look like UTC but the dashboard is local time. Which is it? We look after 5 shops on this login."
+T0007,A0112,1,"Hello, requesting a last-modified column on orders so that incremental loads are possible."
+T0008,A0126,1,My helper and I read the inventory chart differently. Does the line show what's left or what sold?
+T0009,A0141,1,"Hello, what is velocity in the product drill-down? Per day or per week? Thank you"
+T0010,A0142,1,"Hey, cancel please. Not many sales lately and I'd rather keep the money."
+T0011,A0151,1,Thinking of cancelling. It's a nice dashboard but I'm not sure what I'm meant to do with it. Cheers
+T0012,A0176,1,Can exports be scheduled to land in a shared folder every Monday and Thursday?
+T0013,A0186,1,"Hello, export downloads are timing out for our biggest client."
+T0014,A0221,1,What counts as a visit on the traffic chart? It says 300 and I don't believe it. Thanks
+T0015,A0227,1,"Hi team, custom date ranges on the export would help: we report on the 26th to the 25th for one client."
+T0016,A0248,1,"Hello, please cancel. I couldn't work out how to use it for ordering stock and I've gone back to my notebook. Thank you"
+T0017,A0267,1,what is velocity in the product drill-down? per day or per week? - pia
+T0018,A0280,1,The weekly numbers are nice but what am I meant to do with them? Thank you
+T0019,A0299,1,"Sorry if this is obvious. The inventory line for striped tees went flat this week. Does flat mean I've run out, or that nothing sold?"
+T0020,A0317,1,Can I export all 6 shops in one file with a shop column? Right now it's one file per shop.
+T0021,A0372,1,"Hi team, the map shows an order from Iceland. Is that where it was shipped or where they paid from?"
+T0022,A0441,1,"Hello, which of the charts should I actually be looking at? I have about fifteen minutes on a Sunday night."
+T0023,A0451,1,"What's the point of the inventory chart if it doesn't tell me when to order? Genuinely asking, maybe I'm using it wrong. Thank you"
+T0024,A0465,1,"Why does the returning customers number go down when I've had more orders? Thanks, Vera"
+T0025,A0468,1,"Hello, the weekly email didn't arrive this Sunday. Thanks in advance"
+T0026,A0480,1,Is there an API? I'm exporting 10 shops by hand and clicking Export over and over is not a workflow.
+T0027,A0507,1,Does the inventory chart know about stock I sell at markets? It never looks right after a market weekend.
+T0028,A0566,1,"Hi team, is there a discount if I pay for the year?"
+T0029,A0567,1,"Hello, is there a way to tell what I'm going to need next week? I used to just look at sales but now I need to plan stock. - Esme"
+T0030,A0588,1,Can Plumtally work out my next order of tissue paper? My supplier sells in packs of 48 and takes about four weeks.
+T0031,A0600,1,"Hey, accented product names come out garbled when the CSV is opened in Excel. A UTF-8 BOM would fix it. Happy to test a beta."
+T0032,A0009,2,Two of our clients' exports have the same order numbers in them. Mixed up somewhere? It has happened on every export since then.
+T0033,A0024,2,Is the weekly email the same numbers as the dashboard or different ones? Many thanks
+T0034,A0042,2,When does my plan renew? I'd like to stop before it does.
+T0035,A0074,2,"Hi there, why is revenue in the email higher than what I got paid? Is that fees? I'm on my phone most of the time. - Sofia"
+T0036,A0099,2,"Hi team, I've typed in what I pay for fabric in the cost fields. Where do I see the total for an order? Thanks!"
+T0037,A0104,2,"Quick one: in the email, is 'top product' the one that made the most money or the one I sold most of? I'm not a numbers person."
+T0038,A0151,2,"Hi there, please stop my subscription. I need to know what to order, and I can't get that from the dashboard. Thank you"
+T0039,A0176,2,"Hey, is sell-through computed on units or on revenue? Thanks in advance"
+T0040,A0193,2,"Hello, can I get a receipt for last month with my business name on it?"
+T0041,A0251,2,"Hey, could the order map be bigger on a phone? It's my favourite bit. I'm on my phone most of the time."
+T0042,A0264,2,"Hello Plumtally, I'd like to cancel. Nothing is broken, I just don't get much out of it for my ordering."
+T0043,A0268,2,"Hello, we need separate logins for two analysts on the account. Cheers"
+T0044,A0274,2,"Hey, not sure if this is a bug or me, but the inventory chart only lets me look at one product at a time?"
+T0045,A0296,2,"Hey, can I share a picture of the order map on social media? It looks great. I'm on my phone most of the time."
+T0046,A0336,2,"Hey, can I pay with PayPal instead of a card? No rush! Thanks"
+T0047,A0347,2,Is there an API? I'm exporting 5 shops by hand and clicking Export over and over is not a workflow. Thank you
+T0048,A0362,2,"Good evening, can Plumtally work out my next order of zips? My supplier sells in packs of 144 and takes about four weeks."
+T0049,A0380,2,"Hello Plumtally, why does the returning customers number go down when I've had more orders? Thanks, Sana"
+T0050,A0404,2,My card was declined but I have money in the account. Can you try again?
+T0051,A0423,2,I'm taking a break from the shop for a couple of months. What's the easiest way to stop paying and come back later? Thank you
+T0052,A0434,2,"Hi team, does the inventory chart know about stock I sell at markets? It never looks right after a market weekend."
+T0053,A0459,2,"Good evening, this week's email says revenue was $875, my storefront says $502. Which is right? Thanks!"
+T0054,A0480,2,"Hi team, our office IP changed and now we get a security check at every login. Thanks"
+T0055,A0548,2,Refund rows have positive amounts in the CSV. Bug? Thank you
+T0056,A0573,2,"Does the CSV have stock levels in it, or only orders? I want to count what's left. Many thanks"
+T0057,A0615,2,"Hello, what's AOV? It's on the first chart."
+T0058,A0046,3,What does the dotted line on the revenue chart mean? I'm on my phone most of the time.
+T0059,A0063,3,I ran out of heron prints again. I'd looked at the dashboard on Sunday night and nothing told me I was low. Cheers
+T0060,A0064,3,Is there a way to tell what I'm going to need next week? I used to just look at sales but now I need to plan stock. Cheers
+T0061,A0072,3,"Is 'orders' in the email the same as sales? Sorry, new to this. - Ines"
+T0062,A0081,3,Orders from Monday aren't showing in the dashboard.
+T0063,A0085,3,"Hi team, feature request: a plain list of what to reorder this week. That's really the only reason I open the app. It's just me and a part-time helper. Many thanks"
+T0064,A0113,3,Is there a way to export refunds separately from orders? I reconcile against bank statements. This is blocking our month-end reporting.
+T0065,A0113,3,Timestamps in the export look like UTC but the dashboard is local time. Which is it?
+T0066,A0136,3,"What does returning customers mean exactly? Is it anyone who has bought before, ever?"
+T0067,A0176,3,Any plan to export the returning-customer table? We rebuild it ourselves at the moment. Thanks
+T0068,A0245,3,"Good evening, saw a competitor launched a chat box. Will you do something similar? I'd want to see the query it runs before I trust it. Thank you"
+T0069,A0267,3,how do i tell which tea tins to make more of before the busy season? i don't want to sit on stock i can't sell.
+T0070,A0267,3,"Hi there, please stop my subscription. I need to know what to order, and I can't get that from the dashboard. Thanks!"
+T0071,A0294,3,"Morning, can we add two more shops to our account mid-month? How is that billed? Thanks!"
+T0072,A0380,3,i'm stopping the shop for a while to look after family. please cancel.
+T0073,A0400,3,"Hi, does the inventory chart know about stock I sell at markets? It never looks right after a market weekend. I run a small leather goods shop on my own."
+T0074,A0408,3,What does the little arrow next to the revenue number mean? Thanks!
+T0075,A0416,3,"My helper and I read the inventory chart differently. Does the line show what's left or what sold? I usually look on Sunday evening on my phone. Thanks, Ines"
+T0076,A0430,3,Two of my products have swapped names in the charts.
+T0077,A0493,3,Is there a page that just shows what is running low? I can't work it out from the charts.
+T0078,A0505,3,"Hello, what does the dotted line on the revenue chart mean?"
+T0079,A0533,3,Is dashboard revenue before or after refunds and platform fees? We need to reconcile it. - Will
+T0080,A0546,3,"Hi team, bulk export of product cost fields please. We keep them in our own warehouse."
+T0081,A0548,3,Are cancelled orders included in the order count in the weekly email?
+T0082,A0555,3,What does sell-through mean on the inventory page? Is 23% good or bad? Many thanks
+T0083,A0565,3,One client's shop shows zero orders for Tuesday but the storefront has 6. Cheers
+T0084,A0578,3,"Hello, I don't get the difference between units and orders in the weekly email. Which one tells me how much stock went out?"
+T0085,A0605,3,"My card has expired, where do I update it? Thanks in advance"
+T0086,A0607,3,I have 38 products. Checking each one takes most of my Sunday evening. Is there a faster way to see what's low? I usually look on Sunday evening on my phone. Thank you
+T0087,A0010,4,"Hello Plumtally, the weekly numbers are nice but what am I meant to do with them?"
+T0088,A0017,4,"Good evening, can we get a JSON export as well as CSV? We look after 5 shops on this login. Thank you"
+T0089,A0052,4,Webhooks for new orders would save us a lot of polling.
+T0090,A0066,4,"hi there, please cancel. i've started a new job and the shop is going on the back burner."
+T0091,A0069,4,"Dates in the CSV are ambiguous (03/04/2026). Could you switch to ISO dates, or add a setting?"
+T0092,A0102,4,One client's shop shows zero orders for Monday but the storefront has 24. Thank you
+T0093,A0134,4,"Hey, the weekly email didn't arrive this Sunday."
+T0094,A0152,4,"Please close my account. Thank you for the weekly emails, they were nice to get. Thanks in advance"
+T0095,A0182,4,How do I change the address the weekly email goes to? Thanks!
+T0096,A0233,4,"Hey, does the CSV have stock levels in it, or only orders? I want to count what's left."
+T0097,A0256,4,"Hey, dates in the CSV are ambiguous (03/04/2026). Could you switch to ISO dates, or add a setting? Thanks, Ellie"
+T0098,A0268,4,"The export columns changed order on Sunday and broke my import. Please keep the columns stable, or version the format."
+T0099,A0269,4,"Hi, is there an API? I'm exporting 2 shops by hand and clicking Export over and over is not a workflow. - Jonas"
+T0100,A0280,4,"Hi there, I have 52 products. Checking each one takes most of my Sunday evening. Is there a faster way to see what's low?"
+T0101,A0285,4,"Hi team, what's AOV? It's on the first chart."
+T0102,A0302,4,Two of my products have swapped names in the charts. Thanks!
+T0103,A0375,4,"Hello, sales went up after some press and I'm not sure how far ahead to buy mailers. Which chart should I use for that? Orders have doubled since the autumn. Many thanks"
+T0104,A0412,4,What is velocity in the product drill-down? Per day or per week? Thanks!
+T0105,A0417,4,"Good evening, one client's shop shows zero orders for Wednesday but the storefront has 22."
+T0106,A0460,4,Accented product names come out garbled when the CSV is opened in Excel. A UTF-8 BOM would fix it. Thank you
+T0107,A0467,4,"Good evening, please put our VAT number on the invoices. Cheers"
+T0108,A0485,4,"Hi team, can exports be scheduled to land in a shared folder every Monday and Thursday?"
+T0109,A0494,4,"Please put our VAT number on the invoices. Thanks, Pia"
+T0110,A0497,4,Any chance of read-only SQL access? Happy to sign whatever you need.
+T0111,A0507,4,"Morning, please cancel my subscription at the end of the month. The numbers are nice but I still have to work out what to order myself every Sunday."
+T0112,A0510,4,"Hi, please close my account. Thank you for the weekly emails, they were nice to get. Thanks"
+T0113,A0520,4,"hey, which chart tells me what to reorder? i found inventory trend but it's just a line going down. i usually look on sunday evening on my phone."
+T0114,A0550,4,"The export columns changed order on Monday and broke my import. Please keep the columns stable, or version the format. We look after 5 shops on this login. Many thanks"
+T0115,A0565,4,"The export columns changed order on Tuesday and broke my import. Please keep the columns stable, or version the format. Thanks, Will"
+T0116,A0609,4,One client's shop shows zero orders for Sunday but the storefront has 14. Thanks in advance
+T0117,A0633,4,"Hi team, I'm stopping the shop for a while to look after family. Please cancel."
+T0118,A0176,5,Order totals in the export are off by the shipping amount for some of our shops since Tuesday. Our reference for this client: 752. - Femi
+T0119,A0201,5,"Morning, ran out of labels on Friday and lost a week of orders. Is there any way Plumtally could have warned me?"
+T0120,A0256,5,"Hey, we lost a client. How do I remove their shop from the login? Many thanks"
+T0121,A0257,5,I panic-ordered thread again. What do people use to decide how much to buy?
+T0122,A0260,5,"Hey, the email says revenue is up 26%. Up compared to what? Thanks"
+T0123,A0313,5,"Hi team, I'm going to stop the subscription. I don't have time to tap through every product. Thank you"
+T0124,A0382,5,"Hey, accented product names come out garbled when the CSV is opened in Excel. A UTF-8 BOM would fix it."
+T0125,A0382,5,"Hello, please don't rename export columns without warning. My month-end reconciliation broke again. This is blocking our month-end reporting."
+T0126,A0403,5,I was sent the article about the inventory chart. It explains the chart but not what to do with it. How do I tell when to order more buckles?
+T0127,A0408,5,"Hi, the map shows an order from Iceland. Is that where it was shipped or where they paid from? I sell at weekend markets too. Many thanks"
+T0128,A0421,5,"Hi team, is there a simpler view? I just want to know what to do this week."
+T0129,A0476,5,"Please don't rename export columns without warning. My month-end reconciliation broke again. This is blocking our month-end reporting. Thanks, Pia"
+T0130,A0537,5,"Hi, locked out after too many tries, can you help? Thanks"
+T0131,A0561,5,"Hey, what does sell-through mean on the inventory page? Is 9% good or bad?"
+T0132,A0002,6,Following up on my request for API access from last month. Is there a timeline? Two of our clients are asking. Thanks
+T0133,A0013,6,Duplicate order rows in the export after the storefront outage on Monday. This is blocking our month-end reporting. Thank you
+T0134,A0032,6,"Hi, feature request: custom charts. Let me pick the metric, the grouping and the date range, and save them per client. Happy to test a beta. Thank you"
+T0135,A0038,6,Why is revenue in the email higher than what I got paid? Is that fees? I'm on my phone most of the time. Cheers
+T0136,A0064,6,"I've run out of gift boxes twice this month. My wholesaler takes three weeks. Can Plumtally help me order earlier? My wholesaler wants orders by Tuesday. Thanks, Yusuf"
+T0137,A0075,6,Requesting a last-modified column on orders so that incremental loads are possible. Happy to test a beta.
+T0138,A0093,6,"Hi there, what does sell-through 7d mean next to each product?"
+T0139,A0164,6,"Hey, requesting a last-modified column on orders so that incremental loads are possible."
+T0140,A0232,6,"Hello, feature request: a plain list of what to reorder this week. That's really the only reason I open the app. Many thanks"
+T0141,A0250,6,"Hi there, how do I change the address the weekly email goes to? Thanks!"
+T0142,A0263,6,Is stock on hand what is on my shelf or what my storefront thinks I have? They're not the same for me. I usually look on Sunday evening on my phone. Many thanks
+T0143,A0271,6,"Hi, what counts as a visit on the traffic chart? It says 300 and I don't believe it. I sell at weekend markets too. Thank you"
+T0144,A0344,6,"Hi there, does the inventory chart know about stock I sell at markets? It never looks right after a market weekend. It's just me and a part-time helper. - Gio"
+T0145,A0362,6,"Hi, is there a page that just shows what is running low? I can't work it out from the charts. I'm not a numbers person. Thanks in advance"
+T0146,A0441,6,"Morning, I was sent the article about the inventory chart. It explains the chart but not what to do with it. How do I tell when to order more elastic? Thanks!"
+T0147,A0461,6,"Not sure if this is a bug or me, but the inventory chart only lets me look at one product at a time? It's just me and a part-time helper."
+T0148,A0476,6,Is there an API? I'm exporting 5 shops by hand and clicking Export over and over is not a workflow. We look after 7 shops on this login.
+T0149,A0519,6,"Morning, could the order map be bigger on a phone? It's my favourite bit."
+T0150,A0542,6,"Hello, time to cancel, I think. The shop has gone quiet since the summer. - Rafe"
+T0151,A0593,6,The weekly numbers are nice but what am I meant to do with them?
+T0152,A0029,7,"Hey, is there a page that just shows what is running low? I can't work it out from the charts."
+T0153,A0063,7,"Hello Plumtally, why does velocity go up when I sold fewer heron prints this week? I don't understand what it measures."
+T0154,A0085,7,Is there one number I should look at on Sunday before I order bulk spices? There are a lot of charts and I don't know which one matters. My orders go in on Monday morning.
+T0155,A0107,7,"Hi there, how do I pause my subscription? I only sell from October to February."
+T0156,A0127,7,"Feature request: custom charts. Let me pick the metric, the grouping and the date range, and save them per client. We look after 13 shops on this login."
+T0157,A0132,7,"Hello, I exported the orders file but it's a wall of numbers on my phone. Is there a version that just shows totals per product? Thank you"
+T0158,A0154,7,"Morning, webhooks for new orders would save us a lot of polling."
+T0159,A0164,7,Is there a way to export refunds separately from orders? I reconcile against bank statements.
+T0160,A0166,7,"I'd like a warning before something runs out, not a chart afterwards."
+T0161,A0175,7,"My card has expired, where do I update it? Thanks"
+T0162,A0219,7,Is there a simpler view? I just want to know what to do this week. My orders go in on Monday morning. Cheers
+T0163,A0227,7,"Morning, accented product names come out garbled when the CSV is opened in Excel. A UTF-8 BOM would fix it."
+T0164,A0241,7,"Hi team, can someone explain the inventory trend chart in plain words? I've read the help article twice."
+T0165,A0254,7,What does the little arrow next to the revenue number mean? No rush! Thanks in advance
+T0166,A0268,7,"Good evening, bulk export of product cost fields please. We keep them in our own warehouse."
+T0167,A0268,7,We've stopped working with this client. Please cancel the account at the end of the month. Thank you
+T0168,A0365,7,"Hi team, the weekly email didn't arrive this Sunday."
+T0169,A0366,7,"Hello, dashboard won't load on my phone, just a spinning circle. Thanks"
+T0170,A0368,7,"Hi team, the weekly numbers are nice but what am I meant to do with them?"
+T0171,A0406,7,"Hey, over-ordered linen last month because I guessed. Could the app suggest an amount? Thanks"
+T0172,A0412,7,"Hi there, feature request: a plain list of what to reorder this week. That's really the only reason I open the app. Many thanks"
+T0173,A0444,7,"Hello Plumtally, the export columns changed order on Tuesday and broke my import. Please keep the columns stable, or version the format."
+T0174,A0483,7,Big order of lids due and a market fee in the same week. Is there any way to see both against my balance? It's just me and a part-time helper.
+T0175,A0486,7,"Hi, I ran out of fig and cedar candles again. I'd looked at the dashboard on Sunday night and nothing told me I was low. Thanks"
+T0176,A0500,7,"Hello, is there one number I should look at on Sunday before I order bubble wrap? There are a lot of charts and I don't know which one matters. My orders go in on Monday morning."
+T0177,A0595,7,"Morning, I have 57 products. Checking each one takes most of my Sunday evening. Is there a faster way to see what's low?"
+T0178,A0020,8,"Hello Plumtally, how do I pause my subscription? I only sell from October to February. Thanks in advance"
+T0179,A0028,8,Is the revenue in the weekly email gross or net of discounts?
+T0180,A0052,8,"Hello Plumtally, can the orders export include sales tax by state? I need it for filings."
+T0181,A0052,8,"Morning, please put our VAT number on the invoices."
+T0182,A0079,8,Orders from Thursday aren't showing in the dashboard.
+T0183,A0115,8,"Hi, please cancel. I've started a new job and the shop is going on the back burner. Thank you"
+T0184,A0141,8,"Hi team, can I switch from Growth to Starter? I'm not sure I use the extra charts. Thank you"
+T0185,A0182,8,My helper and I read the inventory chart differently. Does the line show what's left or what sold? I'm not a numbers person.
+T0186,A0254,8,How do I pause my subscription? I only sell from October to February. Many thanks
+T0187,A0255,8,"Hello, this week's email says revenue was $2707, my storefront says $2489. Which is right?"
+T0188,A0269,8,Can the orders export include sales tax by state? I need it for filings.
+T0189,A0283,8,Big order of bottles due and a market fee in the same week. Is there any way to see both against my balance? Many thanks
+T0190,A0284,8,"hello plumtally, is there a way to see what this week's restock would cost in total? i always end up adding it up on a calculator."
+T0191,A0320,8,"How do I pause my subscription? I only sell from October to February. Thanks, Noor"
+T0192,A0346,8,My new products don't show up in the inventory chart.
+T0193,A0366,8,"Hello, quick one: in the email, is 'top product' the one that made the most money or the one I sold most of? I usually look on Sunday evening on my phone."
+T0194,A0399,8,"hi there, can my partner have their own login for the same shop?"
+T0195,A0455,8,"Morning, ran out of wreath frames on Monday and lost a week of orders. Is there any way Plumtally could have warned me? Thanks"
+T0196,A0480,8,Can I export all 10 shops in one file with a shop column? Right now it's one file per shop. We look after 10 shops on this login.
+T0197,A0548,8,"Hey, what would the rate limits be if you ship an API? We'd want to pull hourly for 7 shops. - Kira"
+T0198,A0565,8,What time zone are the weekly numbers in? Our clients are in three. Thanks
+T0199,A0006,9,"Hi, on the top products chart, is it ranked by money or by number sold? I'm trying to work out what to make more of."
+T0200,A0030,9,"Hi, how do I reset my password? The link in the email has expired. Thanks"
+T0201,A0030,9,"Hey, hobby's on hold for a while, please stop my subscription."
+T0202,A0037,9,"Quick one: in the email, is 'top product' the one that made the most money or the one I sold most of?"
+T0203,A0130,9,"Hi team, can I log in with a code instead of a password? I never remember it."
+T0204,A0153,9,Accented product names come out garbled when the CSV is opened in Excel. A UTF-8 BOM would fix it.
+T0205,A0176,9,"Hey, how is velocity calculated? Trailing 7 days or 28? Our reference for this client: 580."
+T0206,A0185,9,"Good evening, I'm taking a break from the shop for a couple of months. What's the easiest way to stop paying and come back later? It's only a hobby really. - Sana"
+T0207,A0188,9,"Hello, is there anything cheaper than Starter? I get maybe 7 orders a month."
+T0208,A0245,9,"Dates in the CSV are ambiguous (03/04/2026). Could you switch to ISO dates, or add a setting? We look after 4 shops on this login. - Tess"
+T0209,A0246,9,"Good evening, could we white-label the weekly email for our clients?"
+T0210,A0314,9,Is the weekly email the same numbers as the dashboard or different ones? I sell at weekend markets too.
+T0211,A0405,9,"Is there a report of what sold this week per product, so I can match it against my stock count? I count by hand on Sunday. Thanks!"
+T0212,A0417,9,"Hello, the shop filter on the export page resets every time I switch shops."
+T0213,A0479,9,"Hello, could the order map be bigger on a phone? It's my favourite bit. Thanks in advance"
+T0214,A0512,9,What's AOV? It's on the first chart. Many thanks
+T0215,A0547,9,"Hi, how do I pause my subscription? I only sell from October to February. No rush! Thanks, Mina"
+T0216,A0551,9,Refund rows have positive amounts in the CSV. Bug? Our reference for this client: 753. Thanks!
+T0217,A0551,9,"Hi there, any plan to export the returning-customer table? We rebuild it ourselves at the moment. Thank you"
+T0218,A0561,9,"Hi there, the login page keeps sending me back to the start on my tablet."
+T0219,A0637,9,"Morning, my helper and I read the inventory chart differently. Does the line show what's left or what sold? I run a small soap and skincare shop on my own."
+T0220,A0013,10,"Hey, how is returning customer defined: same email address or same card?"
+T0221,A0032,10,"If you build a query feature, please let us save queries and run them for every shop on the login."
+T0222,A0033,10,Is there a discount if I pay for the year? Cheers
+T0223,A0063,10,Can I switch from Growth to Starter? I'm not sure I use the extra charts.
+T0224,A0123,10,"Hi there, can the Sunday email say what's running low? I read it on my phone and don't often open the dashboard."
+T0225,A0150,10,"Morning, can I pause without losing my history? Thank you"
+T0226,A0153,10,"Hi, any chance of read-only SQL access? Happy to sign whatever you need."
+T0227,A0176,10,"Saw a competitor launched a chat box. Will you do something similar? I'd want to see the query it runs before I trust it. We look after 3 shops on this login. Thanks, Amara"
+T0228,A0176,10,"Morning, requesting a last-modified column on orders so that incremental loads are possible. This is blocking our month-end reporting."
+T0229,A0208,10,Is there somewhere to put my supplier's lead time? With a three-week wait I need to know well before I'm out.
+T0230,A0227,10,Export downloads are timing out for our biggest client. Our reference for this client: 735.
+T0231,A0240,10,Which chart tells me what to reorder? I found inventory trend but it's just a line going down. Cheers
+T0232,A0251,10,"Please close my account. Thank you for the weekly emails, they were nice to get. Thank you"
+T0233,A0290,10,"Hi team, what's AOV? It's on the first chart. Thank you"
+T0234,A0317,10,We need separate logins for two analysts on the account. Cheers
+T0235,A0352,10,"I think I was charged twice this month, can you check? Thanks"
+T0236,A0393,10,"What's the point of the inventory chart if it doesn't tell me when to order? Genuinely asking, maybe I'm using it wrong."
+T0237,A0437,10,"Hi there, why was I charged $12 this month? I thought it was less. Many thanks"
+T0238,A0494,10,"Hey, custom date ranges on the export would help: we report on the 26th to the 25th for one client."
+T0239,A0506,10,"not sure if this is a bug or me, but the inventory chart only lets me look at one product at a time? it's just me and a part-time helper."
+T0240,A0609,10,"Morning, dates in the CSV are ambiguous (03/04/2026). Could you switch to ISO dates, or add a setting? Many thanks"
+T0241,A0619,10,"Orders from Monday aren't showing in the dashboard. Thanks, Liam"
+T0242,A0037,11,Which of the charts should I actually be looking at? I have about fifteen minutes on a Sunday night. I usually look on Sunday evening on my phone.
+T0243,A0048,11,"Good evening, can someone explain the inventory trend chart in plain words? I've read the help article twice."
+T0244,A0103,11,Export downloads are timing out for our biggest client. Many thanks
+T0245,A0105,11,The stock number for lavender soaps is wrong. I counted 17 on the shelf and you say 34. Thank you
+T0246,A0107,11,"locked out after too many tries, can you help?"
+T0247,A0176,11,Product IDs in the export changed for one shop after it reconnected. Our joins broke.
+T0248,A0188,11,Two-factor codes aren't arriving on my phone. Thank you
+T0249,A0202,11,"Last week's orders are counted twice in the email, I think. The total is about double."
+T0250,A0229,11,"Morning, which chart tells me what to reorder? I found inventory trend but it's just a line going down. Thanks, Nico"
+T0251,A0234,11,"Good evening, can I cancel online or do I have to email you? Either way, please cancel my plan."
+T0252,A0282,11,Please cancel. I couldn't work out how to use it for ordering stock and I've gone back to my notebook. - Dmitri
+T0253,A0287,11,"Hello Plumtally, can you cancel at the end of this month? It's been fun but I don't sell enough to need it."
+T0254,A0294,11,Webhooks for new orders would save us a lot of polling. This is blocking our month-end reporting.
+T0255,A0309,11,"hello, what's aov? it's on the first chart. no rush!"
+T0256,A0312,11,"Hello, is the revenue in the weekly email gross or net of discounts? We look after 11 shops on this login."
+T0257,A0356,11,Can my partner have their own login for the same shop?
+T0258,A0390,11,Can Plumtally work out my next order of dye? My supplier sells in packs of 48 and takes about three weeks. I usually look on Sunday evening on my phone.
+T0259,A0399,11,What counts as a visit on the traffic chart? It says 300 and I don't believe it. Many thanks
+T0260,A0438,11,why was i charged $12 this month? i thought it was less.
+T0261,A0444,11,"Hello, refund rows have positive amounts in the CSV. Bug?"
+T0262,A0455,11,"Last week's orders are counted twice in the email, I think. The total is about double. Thanks in advance"
+T0263,A0541,11,"Morning, feature request: custom charts. Let me pick the metric, the grouping and the date range, and save them per client. This is blocking our month-end reporting."
+T0264,A0541,11,"Hello, if you build a query feature, please let us save queries and run them for every shop on the login."
+T0265,A0557,11,What does sell-through mean on the inventory page? Is 33% good or bad? Sorry if this is in the help pages. Thank you
+T0266,A0566,11,Over-ordered lids last month because I guessed. Could the app suggest an amount? Cheers
+T0267,A0578,11,"Hello Plumtally, my helper and I read the inventory chart differently. Does the line show what's left or what sold? Sorry if this is in the help pages. - Ines"
+T0268,A0590,11,"Good evening, on the top products chart, is it ranked by money or by number sold? I'm trying to work out what to make more of. Thanks!"
+T0269,A0625,11,Why does the returning customers number go down when I've had more orders? I sell at weekend markets too. Many thanks
+T0270,A0007,12,"Hi there, our office IP changed and now we get a security check at every login. - Uma"
+T0271,A0103,12,"Hi team, product IDs in the export changed for one shop after it reconnected. Our joins broke. Our reference for this client: 832."
+T0272,A0159,12,"Hello Plumtally, the map shows an order from Chile. Is that where it was shipped or where they paid from?"
+T0273,A0211,12,Do you have a pause button? Emailing you every spring feels silly.
+T0274,A0256,12,"Hello Plumtally, custom date ranges on the export would help: we report on the 26th to the 25th for one client. - Kemi"
+T0275,A0272,12,I've had Plumtally for 16 months and I still don't know what I'm supposed to do with it on a Sunday. Am I missing a page? Thank you
+T0276,A0292,12,How do I change the address the weekly email goes to?
+T0277,A0347,12,"Hi, custom date ranges on the export would help: we report on the 26th to the 25th for one client. - Pia"
+T0278,A0368,12,What does the shaded band on the inventory chart mean?
+T0279,A0368,12,"Morning, is there a page that just shows what is running low? I can't work it out from the charts."
+T0280,A0448,12,"Good evening, could we white-label the weekly email for our clients? We look after 10 shops on this login. Many thanks"
+T0281,A0476,12,What would the rate limits be if you ship an API? We'd want to pull hourly for 7 shops. Thanks in advance
+T0282,A0503,12,"Hi, what does the shaded band on the inventory chart mean? I'm not a numbers person. Thank you"
+T0283,A0526,12,"I'd like to cancel. Nothing is broken, I just don't get much out of it for my ordering. - Liam"
+T0284,A0543,12,"Hi team, I don't get the difference between units and orders in the weekly email. Which one tells me how much stock went out? Cheers"
+T0285,A0544,12,"Morning, is there a way to see what this week's restock would cost in total? I always end up adding it up on a calculator. I usually look on Sunday evening on my phone."
+T0286,A0551,12,"Hi team, are cancelled orders included in the order count in the weekly email? We look after 3 shops on this login. Thanks!"
+T0287,A0624,12,How do I reset my password? The link in the email has expired.

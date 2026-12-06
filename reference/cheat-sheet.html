@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheat sheet · Scenario Design for Agentic Work</title>
+<meta name="description" content="Every template in the course on one printable page: the three questions, segments by behaviour, the primary persona, kinds of goal, the scenario, the scenario brief, the scenario review, the fit scorecard and scenario checks for a coding agent.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Scenario Design <span>for Agentic Work</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons">Lessons</a></li>
+        <li><a href="../assignments.html">Assignments</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html" aria-current="page">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose wide">
+  <p class="eyebrow">Reference · prints on two pages</p>
+  <h1>Cheat sheet</h1>
+  <p class="lede">Every template in the course, in the order you will use them. Keep it open during the assignments, or print it and write on it.</p>
+
+  <h2 id="questions">Three questions, then a check</h2>
+  <ol class="modes-strip four wide">
+    <li class="who"><strong>1. Who are your target users?</strong>Sort people by what they do. Choose who comes first. <em>Leaves you with:</em> a primary persona.</li>
+    <li class="goal"><strong>2. What are their key goals?</strong>Results, not features. Choose one. <em>Leaves you with:</em> a key goal tied to a business objective.</li>
+    <li class="help"><strong>3. How can you help them achieve those goals?</strong>One occasion, step by step. <em>Leaves you with:</em> a scenario, a path and a <q>done</q>.</li>
+    <li class="fit"><strong>Then: did it?</strong>Walk the scenario through what was built. <em>Leaves you with:</em> where it breaks, and three numbers.</li>
+  </ol>
+  <p class="meta">The <a href="glossary.html#premise">premise</a> underneath: nothing is good or bad in itself. It is good if it helps the people it is for to reach their goals. The three questions are from Bruce Temkin's 2004 Forrester report on <a href="glossary.html#scenario-design">Scenario Design</a>. Ask them again whenever the evidence changes.</p>
+
+  <h2 id="templates">Templates, question by question</h2>
+  <div class="sheet wide">
+    <section class="sheet-card who" aria-labelledby="cs-segments">
+      <h3 id="cs-segments">Segments by behaviour</h3>
+      <ol>
+        <li>Read what people said and did. All of it, yourself.</li>
+        <li>Choose two or three <strong>ranges of behaviour</strong>, each with two ends: <em>books weeks ahead</em> to <em>turns up on the day</em>.</li>
+        <li>Place each person on each range, with a line of theirs as evidence.</li>
+        <li>Name each <a href="glossary.html#behavioural-segment">segment</a> by what its people do.</li>
+      </ol>
+      <p><strong>The label test.</strong> Would plan, job title or size have made the same groups? If so, behaviour is not doing the work.</p>
+    </section>
+
+    <section class="sheet-card who" aria-labelledby="cs-persona">
+      <h3 id="cs-persona">Primary persona</h3>
+      <p class="template">Design first for <span class="slot">the mainstream segment that is hardest to serve</span>.</p>
+      <ul>
+        <li>A <a href="glossary.html#persona">persona</a> is a composite of real people. Give it a new name.</li>
+        <li>Every line cites evidence: situation, when and where, what they do next, what gets in the way, their words.</li>
+        <li>No invented colour. If it is not in the evidence, it is not in the persona.</li>
+        <li>Say who is <em>not</em> first, why, and what must not break for them.</li>
+      </ul>
+    </section>
+
+    <section class="sheet-card who" aria-labelledby="cs-right">
+      <h3 id="cs-right">The right customers</h3>
+      <p><a href="glossary.html#customer-fit">Customer fit</a>, side one: which customers to serve first. Score each segment on two things.</p>
+      <div class="quad">
+        <div><p class="quad-title">Value to the business</p><p>Share of revenue. Cancellations a better product could prevent.</p></div>
+        <div><p class="quad-title">Unmet need</p><p>How often they fail to reach the goal today.</p></div>
+      </div>
+      <ul>
+        <li>Count is not value.</li>
+        <li>Loud is not mainstream.</li>
+        <li>A satisfied segment is not the one to design for first.</li>
+      </ul>
+    </section>
+
+    <section class="sheet-card goal" aria-labelledby="cs-goals">
+      <h3 id="cs-goals">Three kinds of goal</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Kind</th><th scope="col">It is</th><th scope="col">Sounds like</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Aspirational</th><td>A lasting wish</td><td>Never be the one who is late</td></tr>
+            <tr><th scope="row">Tactical</th><td>The result wanted this time</td><td>Make my connection</td></tr>
+            <tr><th scope="row">Implementation-specific</th><td>A result tied to one route</td><td>See the departures board</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Design for the <a href="glossary.html#tactical-goal">tactical</a> goal: the result, without the route. The <a href="glossary.html#key-goal">key goal</a> is one tactical goal of the primary persona.</p>
+    </section>
+
+    <section class="sheet-card goal" aria-labelledby="cs-notgoal">
+      <h3 id="cs-notgoal">Four things that are not the goal</h3>
+      <ul>
+        <li><strong>A feature.</strong> <q>Ask a chat box.</q> Ask: to get what?</li>
+        <li><strong>A task.</strong> <q>Check each product.</q> A step on the way.</li>
+        <li><strong>A company objective.</strong> <q>Reduce churn.</q> Nobody wakes up wanting that.</li>
+        <li><strong>A feeling.</strong> <q>Feel confident.</q> Ask what they would have in hand.</li>
+      </ul>
+      <p class="template">Objective <span class="slot">a number the business wants</span> is produced by customer goal <span class="slot">a result the persona wants</span>.</p>
+    </section>
+
+    <section class="sheet-card help" aria-labelledby="cs-scenario">
+      <h3 id="cs-scenario">Scenario</h3>
+      <p>One persona, one goal, one occasion.</p>
+      <p class="template"><strong>Who:</strong> <span class="slot">the primary persona</span><br><strong>Goal:</strong> <span class="slot">the key goal</span><br><strong>Context:</strong> <span class="slot">when, where, on what, how long, what is at stake</span><br><strong>Trigger:</strong> <span class="slot">what sets it off</span><br><strong>Today:</strong> <span class="slot">numbered steps; mark each BREAK</span><br><strong>Done:</strong> <span class="slot">what an observer would see</span></p>
+      <p>Specific enough to rule out some designs. No solution inside it.</p>
+      <p>To find its edges, ask three times each: what did they do just before, and what will they do just afterwards? (Temkin's <a href="https://experiencematters.wordpress.com/2014/05/07/five-questions-that-drive-customer-journey-thinking/">five questions</a>, 2014.)</p>
+    </section>
+
+    <section class="sheet-card help" aria-labelledby="cs-brief">
+      <h3 id="cs-brief">Scenario brief: one page</h3>
+      <ol>
+        <li>Who it is for</li>
+        <li>What they are trying to get done</li>
+        <li>How we will help them get there: a path, not a list of features</li>
+        <li>What we are not building first, and for whom</li>
+        <li>Why the business should want this</li>
+        <li>What we do not know yet, and the cheapest way to find out</li>
+      </ol>
+      <p>Every claim about a customer has evidence after it, or the word <em>assumption</em>.</p>
+    </section>
+
+    <section class="sheet-card help" aria-labelledby="cs-path">
+      <h3 id="cs-path">A path that helps</h3>
+      <ul>
+        <li><strong>Direct.</strong> The key goal starts on the first screen.</li>
+        <li><strong>The right information</strong>, where it is needed, in a form that is easy to take in.</li>
+        <li><strong>Their words.</strong> List the words the persona does not use, and keep them off the path.</li>
+        <li><strong>Each step answers:</strong> what is this telling me, and what do I do next?</li>
+      </ul>
+    </section>
+
+    <section class="sheet-card fit" aria-labelledby="cs-review">
+      <h3 id="cs-review">Scenario review</h3>
+      <p>Take the persona and the goal. Try to reach the goal as that person would. For each step, write down:</p>
+      <ul>
+        <li>what she does, and exactly what comes back;</li>
+        <li>would she know what it is telling her?</li>
+        <li>would she know what to do next?</li>
+        <li>is she closer to the goal?</li>
+      </ul>
+      <p>Any <q>no</q> is a <strong>BREAK</strong>, with a reason. Count the steps, the breaks and the words she does not use. A <a href="glossary.html#scenario-review">review</a> finds breaks. It does not prove fit.</p>
+    </section>
+
+    <section class="sheet-card fit" aria-labelledby="cs-fit">
+      <h3 id="cs-fit">Fit scorecard</h3>
+      <p><a href="glossary.html#customer-fit">Customer fit</a>, side two: how well it helps the chosen customer reach the goal.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Ask</th><th scope="col">Count</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Did they reach the goal?</th><td>Share who say or show that they got what they came for</td></tr>
+            <tr><th scope="row">How much effort?</th><td>Steps, minutes, detours, workarounds</td></tr>
+            <tr><th scope="row">How did it feel?</th><td>Their own words: read them, tag them, quote them</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For one persona and one scenario. An average across all customers hides the people who are stuck. Forrester's index names the three effectiveness, ease and emotion.</p>
+    </section>
+
+    <section class="sheet-card fit" aria-labelledby="cs-first">
+      <h3 id="cs-first">What to fix first</h3>
+      <div class="quad">
+        <div><p class="quad-title">Matters a lot, works badly</p><p>Fix now.</p></div>
+        <div><p class="quad-title">Matters a lot, works well</p><p>Keep it that way.</p></div>
+        <div><p class="quad-title">Matters little, works badly</p><p>Fix cheaply, or leave.</p></div>
+        <div><p class="quad-title">Matters little, works well</p><p>Consider doing less.</p></div>
+      </div>
+      <p>Place each step of the scenario by how much it matters to the customer and how well it works today. Then rank the fixes by value to the customer and value to the business.</p>
+    </section>
+
+    <section class="sheet-card agent" aria-labelledby="cs-prompts">
+      <h3 id="cs-prompts">Two prompts</h3>
+      <p><strong>Build-first.</strong> The agent guesses the user.</p>
+      <p class="template">Build <span class="slot">a feature</span> for <span class="slot">a product</span>.</p>
+      <p><strong>Scenario.</strong> You have decided.</p>
+      <p class="template">Read SCENARIO.md. Build exactly that path. Where it is silent, do the simplest thing and list what you assumed. Check your work against the scenario checks and report each one.</p>
+    </section>
+
+    <section class="sheet-card agent" aria-labelledby="cs-checks">
+      <h3 id="cs-checks">Scenario checks</h3>
+      <p>Turn each clause of <q>done</q> into something that passes or fails.</p>
+      <ul>
+        <li>Work out the expected result <strong>by hand</strong>, before the build exists.</li>
+        <li>Each <a href="glossary.html#scenario-check">check</a> names the evidence it comes from.</li>
+        <li>Include the awkward cases: nothing to do, not enough money, missing data, the wrong user.</li>
+        <li>Check the words too: what must appear, what must not.</li>
+      </ul>
+    </section>
+
+    <section class="sheet-card agent" aria-labelledby="cs-ai">
+      <h3 id="cs-ai">What the AI may do with customers</h3>
+      <p><strong>May:</strong> find lines, tabulate, compute, read a thousand tickets, argue against your draft, build to your specification.</p>
+      <p><strong>May not:</strong> play a customer, invent a quotation or a number, or choose who comes first.</p>
+      <p>Keep an <a href="glossary.html#evidence-trail">evidence trail</a>: every claim points at something a real person said or did, or at a number you computed.</p>
+    </section>
+
+    <section class="sheet-card agent" aria-labelledby="cs-kit">
+      <h3 id="cs-kit">In Claude Code</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Type</th><th scope="col">It does</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><code>/scenario</code></th><td>Asks the three questions, writes SCENARIO.md in your words</td></tr>
+            <tr><th scope="row"><code>/evidence</code></th><td>Lists the lines that bear on a question, word for word</td></tr>
+            <tr><th scope="row"><code>/challenge</code></th><td>Argues against your draft from your own evidence</td></tr>
+            <tr><th scope="row"><code>/review</code></th><td>Walks a scenario through a build and records the breaks</td></tr>
+            <tr><th scope="row"><code>/check</code></th><td>Runs the checker and assesses against the rubric</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>All five are in the <a href="../assignments.html#kit">assignment kit</a>.</p>
+    </section>
+  </div>
+
+  <h2 id="habits">Eight habits to catch in yourself</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Habit</th><th scope="col">What it sounds like</th><th scope="col">Ask instead</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Functionality first</th><td><q>What should it be able to do?</q></td><td>Whose goal does it serve?</td></tr>
+        <tr><th scope="row">Designing for yourself</th><td><q>I would want to query it.</q></td><td>Which line of evidence says the customer would?</td></tr>
+        <tr><th scope="row">Letting the model fill the gap</th><td><q>Build an assistant for the page.</q></td><td>What did I leave the agent to guess?</td></tr>
+        <tr><th scope="row">Designing for the loudest</th><td><q>Our power users keep asking.</q></td><td>How many customers do they stand for?</td></tr>
+        <tr><th scope="row">Everyone</th><td><q>It has to work for all our users.</q></td><td>Who would a design for everyone serve worst?</td></tr>
+        <tr><th scope="row">Segments by label</th><td><q>Basic users and premium users.</q></td><td>What do people in one group do differently?</td></tr>
+        <tr><th scope="row">An objective posing as a goal</th><td><q>Users want to engage more.</q></td><td>What result does the person want?</td></tr>
+        <tr><th scope="row">A check copied from the build</th><td><q>It prints 37, so expect 37.</q></td><td>What did I work out by hand?</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <nav class="pager no-print" aria-label="Related pages">
+    <a href="../tutor.html"><span>Back</span>The AI tutor</a>
+    <a class="next" href="glossary.html"><span>Next</span>The glossary</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Scenario Design for Agentic Work: a short course for graduate students.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

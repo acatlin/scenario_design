@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4: Does it fit? · Scenario Design for Agentic Work</title>
+<meta name="description" content="The third question of Scenario Design and the second side of customer fit: how to run a scenario review, score fit on three counts (goal reached, effort, feeling), decide what to fix first, and read claims about product-market fit.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Scenario Design <span>for Agentic Work</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons" aria-current="true">Lessons</a></li>
+        <li><a href="../assignments.html">Assignments</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <ol class="lesson-steps" aria-hidden="true">
+    <li class="past"></li><li class="past"></li><li class="past"></li><li aria-current="step"></li><li></li>
+  </ol>
+  <p class="eyebrow">Lesson 4 of 5 · about 13 minutes</p>
+  <h1>Does it fit?</h1>
+  <p class="lede">The third question carries its own test. How well does the thing work, for this person, on this goal? You can check that cheaply and alone before any customer sees it, and then properly, with customers.</p>
+
+  <div class="callout win">
+    <p class="callout-title">By the end you can</p>
+    <p>Run a <a href="../reference/glossary.html#scenario-review">scenario review</a> on something that has been built, and score its fit on <strong>three counts</strong>: goal reached, effort, feeling.</p>
+  </div>
+
+  <h2 id="help">Helping is a path, not a feature list</h2>
+  <p>The final test of anything a customer uses, Temkin's report says, is how well it works. Its advice under the third question comes down to making each step towards the goal easy, and it is specific about how.</p>
+  <ul>
+    <li><strong>A direct path.</strong> When a pharmacy chain learned that its best customers were heavy buyers of cosmetics, it moved the cosmetics from a back corner to the front of more than a thousand shops. If the key goal on a phone line is opening hours, opening hours belong in the first menu.</li>
+    <li><strong>Useful, usable content.</strong> The right information, where it is needed, in a form that is easy to take in, in words the audience uses. A travel site found that customers liked to look for cheaper flights a day either side of their dates, and renamed the option from a label of its own invention to a plain description of what it did.</li>
+    <li><strong>The persona in the room.</strong> One card company put the persona's picture and goal on the cover of every design document.</li>
+  </ul>
+  <p>Ron Rogowski's restatement keeps the same two headings: <a href="https://uxmag.com/articles/scenario-design-unifies-the-splinternet-experience">provide direct paths to user goals</a>, and make content useful and usable. Then comes the fourth practice, which is the subject of this lesson: test it.</p>
+
+  <h2 id="review">A scenario review: walk it through</h2>
+  <p>The report calls an expert walk-through of this kind a scenario review, and counts it among the quickest and cheapest tests there are: useful when planning a redesign, when checking a prototype, and before testing with users. The method fits on a card.</p>
+  <ol>
+    <li>Take the persona and the goal from your scenario.</li>
+    <li>Try to reach the goal as that person would, on her device, with her time and her words.</li>
+    <li>At each step, ask three things. Would she know what this is telling her? Would she know what to do next? Is she closer to the goal?</li>
+    <li>Any <q>no</q> is a <strong>break</strong>. Write down the reason.</li>
+    <li>Stop when she reaches <q>done</q> or would give up. Count the steps, the breaks and the words she does not use.</li>
+  </ol>
+  <p>Here is one, for the veterinary clinic of <a href="0003-goals-not-features.html">lesson 3</a>. Suppose the clinic built the online pharmacy it asked for. The scenario's <q>done</q> was: in under a minute, on her phone, the owner has asked for the repeat and has been told which day it will be ready.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>A scenario review of an invented build</caption>
+      <thead><tr><th scope="col">Step</th><th scope="col">What she does and sees</th><th scope="col">Verdict</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1</th><td>Opens the clinic's site. A banner for supplements, and a button marked Shop.</td><td>Break: is a repeat prescription <q>shopping</q>?</td></tr>
+        <tr><th scope="row">2</th><td>Taps Shop. A search box, and filters by animal and brand.</td><td>Break: she knows the dog, not the brand.</td></tr>
+        <tr><th scope="row">3</th><td>Types the name from the box of tablets. Twelve results in three strengths.</td><td>Break: which one is his?</td></tr>
+        <tr><th scope="row">4</th><td>Picks one. Adds it to the basket. Is asked to create an account.</td><td>Break: the clinic already knows her.</td></tr>
+        <tr><th scope="row">5</th><td>Checks out. No word on when it will be ready.</td><td><q>Done</q> not reached.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Five steps, four breaks, and the goal not reached. Nothing in the build is broken in the engineer's sense. It fails the person it was for.</p>
+  <p>A review has one large limit: the reviewer is you. <a href="0001-three-questions.html#why">Lesson 1</a> named the bias, and the remedy in <a href="https://www.nngroup.com/articles/false-consensus/">Nielsen Norman Group's account</a> of it is to test with real users. So a review finds breaks. It does not prove fit.</p>
+
+  <h2 id="three-counts">Fit on three counts</h2>
+  <p>At the end of 2008 Forrester asked 4,564 American consumers three things about the firms they dealt with: did the firm meet your needs, was it easy to work with, and was it enjoyable? In every one of twelve industries, fewer people said <q>enjoyable</q> than said the firm met their needs. Television providers managed 63% on needs and 39% on enjoyment.<span class="snref"></span><span class="sidenote">From Temkin's slides for a conference in January 2009, <cite>Where Are You on Your Journey?</cite>, reporting a Forrester survey of consumers who had dealt with firms in twelve industries. A stated-opinion survey, long ago: use it for the three questions, not for the numbers.</span> The three are different measurements, and a product can pass one and fail another.</p>
+  <p>Forrester still asks the same three, under new names. Its index now scores <a href="https://www.forrester.com/what-it-means/ep377-cx-index-low-point">effectiveness, ease and emotion</a>: how well a brand meets customers' needs, how easy it is to do business with, and how dealing with it made them feel.</p>
+  <p>They translate directly into three counts for the second side of <a href="../reference/glossary.html#customer-fit">customer fit</a>: whether what you built fits the customer you chose.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Three counts, for one persona and one scenario</caption>
+      <thead><tr><th scope="col">Ask</th><th scope="col">Count</th><th scope="col">Where it comes from</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Did they reach the goal?</th><td>The share who say, or show, that they got what they came for</td><td>A one-question survey at the end of a visit; a completed order; a task finished</td></tr>
+        <tr><th scope="row">How much effort did it take?</th><td>Steps, minutes, detours and workarounds</td><td>Usage logs: where people go, where they stop, what they export or redo</td></tr>
+        <tr><th scope="row">How did it feel?</th><td>Their own words, read, tagged and quoted</td><td>Support tickets, comments, calls</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout ds">
+    <p class="callout-title">In your language</p>
+    <p>An average over all customers is accuracy on an imbalanced dataset. If most customers are easily pleased, the overall figure looks healthy while the segment you chose to serve fails most of the time. Report the three counts for that segment, on that scenario, as you would report recall for the class you care about. The analogy breaks at the labels: people who answer a survey choose to, and <q>how did it feel</q> has to be read before it can be counted.</p>
+  </div>
+
+  <h2 id="first">What to fix first</h2>
+  <p>A review and three counts will give you more faults than you can fix. Temkin's report on journey maps offers a way to rank them: place each step by how much it matters to the customer and by how well it works today. The steps that matter most and work worst come first.</p>
+
+  <figure>
+    <svg class="diagram" viewBox="0 0 480 246" role="img" aria-label="A two by two grid. The horizontal axis is how much a step matters to the customer; the vertical axis is how well it works today. Matters little and works well: consider doing less. Matters a lot and works well: keep it that way. Matters little and works badly: fix cheaply or leave. Matters a lot and works badly, highlighted: fix now.">
+      <rect class="box-plain" x="62" y="8" width="200" height="92" rx="6"/>
+      <text x="162" y="50" text-anchor="middle">Consider doing less</text>
+      <text class="t-small" x="162" y="68" text-anchor="middle">matters little, works well</text>
+      <rect class="box-plain" x="270" y="8" width="208" height="92" rx="6"/>
+      <text x="374" y="50" text-anchor="middle">Keep it that way</text>
+      <text class="t-small" x="374" y="68" text-anchor="middle">matters a lot, works well</text>
+      <rect class="box-plain" x="62" y="108" width="200" height="92" rx="6"/>
+      <text x="162" y="150" text-anchor="middle">Fix cheaply, or leave</text>
+      <text class="t-small" x="162" y="168" text-anchor="middle">matters little, works badly</text>
+      <rect class="m-fit" x="270" y="108" width="208" height="92" rx="6"/>
+      <text class="t-title" x="374" y="150" text-anchor="middle">Fix now</text>
+      <text class="t-small" x="374" y="168" text-anchor="middle">matters a lot, works badly</text>
+      <text class="t-small" x="270" y="226" text-anchor="middle">how much the step matters to the customer</text>
+      <text class="t-small" x="26" y="104" text-anchor="middle" transform="rotate(-90 26 104)">how well it works today</text>
+    </svg>
+    <figcaption>Where each step of a scenario falls. The idea is from <cite>Mapping The Customer Journey</cite> (Forrester, 2010); the drawing and its wording are ours.</figcaption>
+  </figure>
+
+  <p>Then rank the candidate fixes a second time, by value to the customer and value to the business. A fix that is high on both goes first. This is where the objectives you paired with goals in lesson 3 earn their keep.</p>
+
+  <h2 id="market">The same question at the scale of a market</h2>
+  <p>People who fund companies ask the fit question about a whole market, and their vocabulary is worth knowing. Marc Andreessen's 2007 essay defined <a href="../reference/glossary.html#product-market-fit">product/market fit</a> as being in a good market with <a href="https://pmarchive.com/guide_to_startups_part4.html">a product that can satisfy that market</a>. Sean Ellis proposed a way to measure it: ask users how they would feel if they could no longer use the product, and look for at least 40% who say <a href="https://venturehacks.com/sean-ellis-interview">very disappointed</a>.</p>
+  <p>Treat the number as a data scientist would. Ellis offered it as a pattern he had seen, and said in the same interview that he was working it out as he went. The data behind it has not been published, as far as we could find. It records what people say, not what they do, and a consultant who scored above 40% with a product that failed has described <a href="https://kromatic.com/blog/false-positives-and-product-market-fit/">how early users answer for the promise</a> and not for the product. The best-known success story, an email company that <a href="https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/">raised its score from 22% to 58%</a>, is the founder's own account, and part of the rise came from narrowing the survey to the customers who already loved it.</p>
+  <p>That last detail is the useful one. The score went up when the company chose its customers. The two sides of fit meet there: you cannot say how well something fits until you have said whom it is meant to fit. The firm behind the Value Proposition Canvas makes the standard of proof explicit: <q><a href="https://www.strategyzer.com/library/the-value-proposition-canvas">Fit is a claim until customers confirm it.</a></q></p>
+
+  <div class="reveal" id="l4-review" data-min-chars="140">
+    <p class="reveal-title">Your turn: review a build</p>
+    <p>An invented case. A city museum had an agent build <q>Plan your visit</q>. The scenario: a parent with two children under ten, on a Saturday morning, deciding whether to come today. <q>Done</q>: within two minutes, on a phone, she knows the next entry time with room for three, and what it will cost.</p>
+    <p>What was built:</p>
+    <ol>
+      <li>The page opens on a carousel of current exhibitions.</li>
+      <li>Under it, a chat box: <q>Ask me anything about your visit</q>.</li>
+      <li>She types <q>can we come today</q>. Reply: the museum is open 10 to 5 daily except Mondays, and timed tickets are recommended at peak periods.</li>
+      <li>She types <q>is there space at 11 for 1 adult 2 kids</q>. Reply: please see the ticketing portal for live availability, with a link.</li>
+      <li>The portal asks her to choose a ticket type from nine concession categories, then a date, then a time. The total appears after she creates an account.</li>
+    </ol>
+    <p>Before you read on: mark each step as fine or as a break, with a reason. Then say what you would count, once real visitors use it, for each of the three counts.</p>
+    <label for="l4-answer">Your review and your three counts</label>
+    <textarea id="l4-answer" rows="7"></textarea>
+    <p class="reveal-hint">The button unlocks once you have written a few sentences.</p>
+    <button type="button" class="button" data-reveal hidden>Compare with a worked answer</button>
+    <div class="reveal-answer">
+      <p><strong>Step 1: break.</strong> It answers a question she has not asked yet. <strong>Step 2: break.</strong> She must compose a question, by typing, with two children beside her. <strong>Step 3: break.</strong> True, and no closer: she asked about today and got the weekly hours. <strong>Step 4: break.</strong> The one thing she needs, it cannot see. <strong>Step 5: break,</strong> twice: <q>concession categories</q> is the museum's word, and the price waits behind an account.</p>
+      <p>Five steps, five breaks, <q>done</q> not reached inside two minutes.</p>
+      <p><strong>Goal reached:</strong> of Saturday-morning visits from a phone, the share that end with a booking for today, or a one-tap question on leaving: did you find out whether you can come? <strong>Effort:</strong> messages typed, screens seen and seconds spent before a time and a price are both on screen. <strong>Feeling:</strong> what people type into the chat box when it fails them, read and tagged.</p>
+      <p>Notice that the review took five minutes and needed no visitors. Notice also what it cannot tell you: whether a parent on a Saturday morning really decides this way. For that you ask parents.</p>
+    </div>
+  </div>
+
+  <div class="callout source">
+    <p class="callout-title">Read this next · 4 minutes</p>
+    <p><a href="https://www.strategyzer.com/library/survival-of-the-fittest">Nabila Amarsy, <cite>Survival of the fittest</cite></a> (Strategyzer, 2014). Three kinds of fit, each defined by the evidence you would need to claim it. Then, with ten more minutes, <a href="https://pmarchive.com/guide_to_startups_part4.html">Andreessen's essay</a>.</p>
+    <p>Strategyzer sells software and training built on its canvas, and Andreessen is an investor writing from what he has seen. Both are worth reading for their definitions. Neither is a study.</p>
+  </div>
+
+  <div class="callout ask">
+    <p class="callout-title">Ask the tutor</p>
+    <p>Anything unclear? Ask. In the assignment kit, <code>/review</code> walks a scenario through a build with you: it operates the build and shows exactly what comes back, and you answer the three questions as the persona. The <a href="../tutor.html">AI tutor</a> will ask what you would count for each of the three. The terms are in the <a href="../reference/glossary.html">glossary</a>, and the review sheet and the grid are on the <a href="../reference/cheat-sheet.html">cheat sheet</a>.</p>
+  </div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+    <h2 class="quiz-title" id="quiz-title">Check yourself</h2>
+    <p class="quiz-intro">Seven questions, from memory. Two reach back to earlier lessons on purpose.</p>
+    <script type="application/json">
+{
+  "id": "lesson-4",
+  "questions": [
+    {
+      "id": "l4-q1",
+      "prompt": "In a scenario review, what do you record as a break?",
+      "options": ["A screen that looks out of date", "A step where the persona gets stuck", "A feature that a competitor already has", "A colour that fails the brand guide"],
+      "answer": 1,
+      "why": "A break is any step where the persona would not know what she is being told, would not know what to do next, or is no closer to the goal."
+    },
+    {
+      "id": "l4-q2",
+      "prompt": "Of one persona's visits, 34% end with the customer saying they got what they came for. Which part of fit does that number measure?",
+      "options": ["How much effort it took", "How the experience felt overall", "How often they came back", "Whether they reached the goal"],
+      "answer": 3,
+      "why": "Fit has three counts: did they reach the goal, how much effort did it take, how did it feel. 'Got what I came for' is the first."
+    },
+    {
+      "id": "l4-q3",
+      "prompt": "Across all customers, 70% say they got what they came for. Why is that number not enough to judge fit?",
+      "options": ["It hides the segment that is stuck", "It should be reported as a fraction", "It ignores how much revenue they bring", "It was measured before the latest release"],
+      "answer": 0,
+      "why": "Fit is judged for one persona and one scenario. An average across everyone can look healthy while the segment you chose to serve first fails most of the time."
+    },
+    {
+      "id": "l4-q4",
+      "prompt": "A step of the scenario matters a lot to the customer and works badly today. What does the grid say to do?",
+      "options": ["Keep it up", "Leave it alone", "Fix it now", "Do less here"],
+      "answer": 2,
+      "why": "High importance and low quality is a broken moment that matters. Those come first; then rank the fixes by value to the customer and to the business."
+    },
+    {
+      "id": "l4-q5",
+      "prompt": "A build passes a scenario review with no breaks. What has been shown?",
+      "options": ["Real customers will now reach the goal", "No break was found by the reviewer", "The product has product-market fit at last", "The business objective has now been met"],
+      "answer": 1,
+      "why": "A review is done by you, standing in for the persona. It finds breaks cheaply. Only real customers reaching real goals show fit."
+    },
+    {
+      "id": "l4-q6",
+      "prompt": "From lesson 3. What must a scenario's 'done' be?",
+      "options": ["Something the persona would feel", "Something the business wants most", "Something the agent can build", "Something an observer could check"],
+      "answer": 3,
+      "why": "'Done' says what an observer would see when the goal is reached. That is what lets you turn it into checks."
+    },
+    {
+      "id": "l4-q7",
+      "prompt": "From lesson 2. One segment files most of the feature requests. What does that tell you?",
+      "options": ["That it is the mainstream segment", "That it is the least satisfied", "That it is loud, nothing more", "That it brings the most revenue"],
+      "answer": 2,
+      "why": "Loud is not mainstream. The customers who write requests are often few, articulate and already well served. Check their share of customers and of value before designing for them."
+    }
+  ]
+}
+    </script>
+    <p class="quiz-fallback">The quiz needs JavaScript. Without it, cover the page and answer from memory: what three questions do you ask at each step of a review, what are the three counts of fit, and which steps do you fix first?</p>
+  </section>
+
+  <p class="meta">Sources were read on 6 December 2026. Quotations keep the spelling and punctuation of the originals. The veterinary clinic's build and the museum are invented.</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="0003-goals-not-features.html"><span>Lesson 3</span>Goals, not features</a>
+    <a class="next" href="0005-scenario-design-for-agents.html"><span>Lesson 5</span>Scenario design for agentic work</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Scenario Design for Agentic Work: a short course for graduate students. The veterinary clinic's build and the museum on this page are invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

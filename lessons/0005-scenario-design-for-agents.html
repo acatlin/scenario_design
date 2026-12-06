@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5: Scenario design for agentic work · Scenario Design for Agentic Work</title>
+<meta name="description" content="How to turn a scenario into a specification and scenario checks for a coding agent, what an AI may and may not do with customers, and how the three questions apply when your user is itself an agent.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Scenario Design <span>for Agentic Work</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons" aria-current="true">Lessons</a></li>
+        <li><a href="../assignments.html">Assignments</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <ol class="lesson-steps" aria-hidden="true">
+    <li class="past"></li><li class="past"></li><li class="past"></li><li class="past"></li><li aria-current="step"></li>
+  </ol>
+  <p class="eyebrow">Lesson 5 of 5 · about 13 minutes</p>
+  <h1>Scenario design for agentic work</h1>
+  <p class="lede">A coding agent needs to be told what done looks like. So do you. A scenario gives you both the same answer, and it gives you something to check the agent's work against that the agent did not write.</p>
+
+  <div class="callout win">
+    <p class="callout-title">By the end you can</p>
+    <p>Turn a scenario into a <strong>specification</strong> and <strong>scenario checks</strong> for a coding agent, and say which jobs in customer work an AI may do and which it may not.</p>
+  </div>
+
+  <h2 id="done">The documentation says how. It does not say for whom</h2>
+  <p>The makers of coding agents are clear that an agent needs a test of its own work. Claude Code's guide puts it this way: if the agent has nothing to run that tells it whether the work is done, then <q><a href="https://code.claude.com/docs/en/best-practices">“looks done” is all it has to go on</a></q>. The same page suggests having the agent interview you until it could write a specification, and then building from that file in a fresh session.</p>
+  <p>Anthropic's guide to evaluations makes the matching point about teams. Writing tests for an agent forces a team to say what success means, and it settles the cases where two engineers would read the same specification differently. It defines a good test as one where two people who know the domain would reach the same verdict independently, and it suggests starting with twenty to fifty simple tasks <a href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents">drawn from real failures</a>.</p>
+  <p>Both documents are about building the thing right. Neither tells you which thing, or for whom, and the evaluations guide says plainly that it is about tests that run <q>without real users</q>. That gap is where the first four lessons fit. The specification's <q>done</q> is the scenario's <q>done</q>. The tests are the scenario, case by case.<span class="snref"></span><span class="sidenote">Lining the scenario up with the specification and the checks is our synthesis. We found no Anthropic page that uses the word <q>scenario</q> in this sense. Both guides are a vendor's documentation of its own product: authoritative on how the tool is meant to be used, and not evidence about your customers.</span></p>
+
+  <h2 id="chain">From scenario to checks</h2>
+  <figure>
+    <svg class="diagram" viewBox="0 0 480 150" role="img" aria-label="A chain of five boxes. Evidence, what customers said and did, leads to a scenario: who, goal, context, done. The scenario leads to a specification and scenario checks, with expected results worked out by hand. Those go to the agent, which builds. Then a scenario review by you. An arrow returns from the review to the evidence, labelled then real customers, and what they do is new evidence.">
+      <defs>
+        <marker id="l5-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path class="arrowhead" d="M0 0L10 5L0 10z"/>
+        </marker>
+      </defs>
+      <rect class="m-who" x="1" y="10" width="84" height="56" rx="6"/>
+      <text x="43" y="34" text-anchor="middle">Evidence</text>
+      <text class="t-small" x="43" y="51" text-anchor="middle">said and did</text>
+      <path class="line" d="M85 38H97" marker-end="url(#l5-arrow)"/>
+      <rect class="m-goal" x="99" y="10" width="84" height="56" rx="6"/>
+      <text x="141" y="34" text-anchor="middle">Scenario</text>
+      <text class="t-small" x="141" y="51" text-anchor="middle">who, goal, done</text>
+      <path class="line" d="M183 38H195" marker-end="url(#l5-arrow)"/>
+      <rect class="m-help" x="197" y="10" width="92" height="56" rx="6"/>
+      <text x="243" y="30" text-anchor="middle">Spec and</text>
+      <text x="243" y="45" text-anchor="middle">checks</text>
+      <text class="t-small" x="243" y="60" text-anchor="middle">by hand</text>
+      <path class="line" d="M289 38H301" marker-end="url(#l5-arrow)"/>
+      <rect class="m-agent" x="303" y="10" width="78" height="56" rx="6"/>
+      <text x="342" y="34" text-anchor="middle">Agent</text>
+      <text class="t-small" x="342" y="51" text-anchor="middle">builds</text>
+      <path class="line" d="M381 38H393" marker-end="url(#l5-arrow)"/>
+      <rect class="m-fit" x="395" y="10" width="84" height="56" rx="6"/>
+      <text x="437" y="34" text-anchor="middle">Review</text>
+      <text class="t-small" x="437" y="51" text-anchor="middle">by you</text>
+      <path class="line" d="M437 68V100H43V70" marker-end="url(#l5-arrow)"/>
+      <text class="t-small" x="240" y="118" text-anchor="middle">then real customers: what they do is new evidence</text>
+    </svg>
+    <figcaption>The agent appears once in this chain. Everything to its left is yours to decide, and everything to its right is yours to judge.</figcaption>
+  </figure>
+
+  <div class="table-wrap">
+    <table>
+      <caption>What each part of a scenario becomes</caption>
+      <thead><tr><th scope="col">In the scenario</th><th scope="col">In the specification</th><th scope="col">As a check</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Who, and their words</th><td>Who it is for, who it is not for yet, words to use and to avoid</td><td>Words that must appear, words that must not</td></tr>
+        <tr><th scope="row">Goal and <q>done</q></th><td>The definition of done</td><td>One pass-or-fail check for each clause of <q>done</q></td></tr>
+        <tr><th scope="row">Context</th><td>Limits: the device, the time, what she has to hand</td><td>At most so many steps, lines or seconds</td></tr>
+        <tr><th scope="row">Today's breaks</th><td>What must not happen again</td><td>A check that fails if it does</td></tr>
+        <tr><th scope="row">The awkward occasions</th><td>What to do when there is nothing to do, not enough money, missing data, the wrong user</td><td>One case each, with the expected result</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Three rules make <a href="../reference/glossary.html#scenario-check">scenario checks</a> worth having.</p>
+  <ul>
+    <li><strong>Work out the expected result by hand, before the build exists.</strong> A check copied from the tool's output can only confirm the tool.</li>
+    <li><strong>Check the outcome, not the claim.</strong> The evaluations guide separates what an agent says it did from the state of the world afterwards. An agent's report that every check passes is a claim.</li>
+    <li><strong>Give each check its evidence.</strong> A check with no line behind it is your assumption, wearing a test's clothes.</li>
+  </ul>
+
+  <h2 id="prompt">The prompt that follows</h2>
+  <p>With a scenario file in the folder, the prompt can be short:</p>
+  <blockquote>
+    <p>Read SCENARIO.md. Build exactly that path. Where it is silent, do the simplest thing, and list what you assumed. Do not add features it does not ask for.</p>
+  </blockquote>
+  <p>The second sentence matters most. Every brief is silent somewhere, and the agent fills the silence: with a price, a rule, a default. Asking for the list turns hidden guesses into questions you can take to a customer. It is the practical answer to the <a href="../reference/glossary.html#model-referential-design">model-referential design</a> of lesson 1.</p>
+  <p>Temkin, writing about agents in 2025, starts from the same place. The first of his <a href="https://humanityatscale.substack.com/p/draft-agentic-ai-the-hype-the-reality">five principles</a> for putting agents to work is to define the ultimate goal, and his example of a badly chosen one is a service agent told to keep calls short: it hurries, and customers leave frustrated. The other four are clear boundaries, escalating when uncertain, decisions that can be traced, and preserving human agency. The scenario file is where the first principle lives. The list of assumptions is a small instance of the fourth.</p>
+
+  <div class="callout ds">
+    <p class="callout-title">In your language</p>
+    <p>Scenario checks are tests written before the code, with the customer as the source of the tests. The analogy breaks where it always does: passing your own tests is not performance in production. A build that passes every check has met your reading of the scenario. Whether the scenario was right is a question for real customers.</p>
+  </div>
+
+  <h2 id="may">What an AI may do with customers, and what it may not</h2>
+  <p>There is a job in customer work that language models now do well. In 2010 Temkin's report on listening to customers drew a grid of feedback: asked-for or volunteered, structured or free text. Companies lived in the asked-for, structured corner, the survey score. The volunteered free text, in calls, emails and tickets, was where the reasons were, and it was expensive to read.<span class="snref"></span><span class="sidenote"><cite>Crafting Your Voice Of The Customer Program</cite>, Forrester, March 2010. One firm in the report found that its scores pointed at a process while the customers' own comments showed that the trouble was how the process was explained.</span> A model will read two thousand tickets, find the ones that bear on a question and quote them. You still check the tags, and you still decide what they mean.</p>
+  <p>There is another job it should not be given: standing in for the customer. The evidence has grown quickly, and it points one way. In 2024 researchers at Nielsen Norman Group generated <a href="../reference/glossary.html#synthetic-user">synthetic users</a> for three studies they had already run with people. They found the generated feedback shallow and too favourable, and <a href="https://www.nngroup.com/articles/synthetic-users/">advised against</a> using it in place of research with real users. Larger tests have followed.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Language models as stand-ins for people: four tests</caption>
+      <thead><tr><th scope="col">Who tested</th><th scope="col">What they compared</th><th scope="col">What they found</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/">Nielsen Norman Group, 2026</a></th><td>604 professionals and 120 generated respondents, on one open question</td><td>The same overall conclusion, but <q>the synthetic responses varied much less than the human ones</q></td></tr>
+        <tr><th scope="row"><a href="https://www.nature.com/articles/s41586-026-10742-x">Ashokkumar and colleagues, <cite>Nature</cite>, 2026</a></th><td>A model's predictions for 70 survey experiments with 119,330 participants</td><td>It ranked the effects well and overestimated their size</td></tr>
+        <tr><th scope="row"><a href="https://arxiv.org/abs/2509.19088">Peng and colleagues, <cite>Science Advances</cite>, 2026</a></th><td><q>Digital twins</q> of individuals, each built from that person's answers to more than 500 questions</td><td>A weak match with the real person: an average correlation of 0.20</td></tr>
+        <tr><th scope="row"><a href="https://arxiv.org/abs/2603.00059">Miklian and colleagues, 2026</a> (a preprint)</th><td>A survey of 420 software developers, and five models asked to reproduce it</td><td>Plausible answers that missed the counter-intuitive findings, which were the valuable ones</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Read as a data scientist, the pattern is familiar. The models do tolerably at averages over populations that somebody has already measured. They do badly at individuals, at variance, and at anything new. <q>Who are your users?</q> is a question about people you have not measured yet.</p>
+  <p>Temkin's report made a prediction in 2004 that is worth rereading now: that personas would one day come ready-made, to supply most of the customer insight a firm needs when it is short of budget. A model will write you that persona in ten seconds. Forrester's analysts now say what such a persona is good for: it can <a href="https://www.forrester.com/blogs/the-real-promise-of-synthetic-personas-is-better-activation/">extend personas built from research</a>, it does not replace them, and it cannot be made from a prompt alone. What a model cannot supply is the remainder, the part that is true of your customers and not of customers in general, and that is the part a design turns on. So the rule in this course is short. An AI may gather, read, count, argue and build. It may not play the customer, invent what a customer said, or choose who comes first.</p>
+
+  <h2 id="agent-user">When your user is an agent</h2>
+  <p>Some of what you build will be used by another agent: a tool, an interface, a set of documents that an assistant reads on a person's behalf. The three questions still hold. <em>Who</em> is a particular agent acting for a particular kind of person. Its <em>goals</em> are the tasks people hand to their agents, in their own words. <em>Help</em> means tools shaped around those goals and not around your data model: Anthropic's guide to <a href="https://www.anthropic.com/research/writing-tools-for-agents">writing tools for agents</a> suggests one tool that schedules a meeting, in place of three that list users, list events and create an event. A scenario review is cheaper here than anywhere, because you can run it a hundred times. As a Microsoft developer post puts it, <q><a href="https://developer.microsoft.com/blog/what-is-agent-experience-ax/">Agents are users now too, and they’re easier to watch.</a></q></p>
+  <p>Check, too, that the person wants an agent to act for them at all. In a Forrester survey of 2026, three-quarters of online adults in three countries were <a href="https://www.forrester.com/blogs/consumers-arent-ready-to-delegate-payments-to-ai-agents/">uncomfortable letting an agent buy and pay</a> on its own, even within limits they had set. How far the agent may go is part of the scenario, and it is the customer's answer to give.</p>
+
+  <div class="reveal" id="l5-checks" data-min-chars="140">
+    <p class="reveal-title">Your turn: turn a done into checks</p>
+    <p>Take the commuter of <a href="0003-goals-not-features.html#scenario">lesson 3</a>. She is on a late train, phone in one hand, four minutes from the junction. Her <q>done</q>:</p>
+    <blockquote>
+      <p>Before the train stops she knows whether the connection will wait, which platform to run to, and what to take if it has gone.</p>
+    </blockquote>
+    <p>Before you read on, write four scenario checks for whatever an agent builds for her. Make one of them an awkward occasion, and one about words. For each, say how you would know the expected result without running the build.</p>
+    <label for="l5-answer">Your four checks</label>
+    <textarea id="l5-answer" rows="7"></textarea>
+    <p class="reveal-hint">The button unlocks once you have written a few sentences.</p>
+    <button type="button" class="button" data-reveal hidden>Compare with a worked answer</button>
+    <div class="reveal-answer">
+      <p><strong>1. The plain case.</strong> Her train is six minutes late and the connection is held. The first screen says that it will wait and gives the platform. <em>Expected by hand:</em> from the timetable and the operator's holding rule, written down before the build.</p>
+      <p><strong>2. An awkward occasion: it has gone.</strong> The connection left on time. The first screen says so and names the next train she can take, with its time and platform. <em>Expected by hand:</em> the next departure in the timetable after her arrival plus the walk between platforms.</p>
+      <p><strong>3. Context.</strong> No typing and no more than one tap to reach the answer, at a phone's width. <em>From:</em> one hand, four minutes.</p>
+      <p><strong>4. Words.</strong> The screen says <q>your connection</q> and a platform number. It does not show a train's operating code or the word <q>service</q> for a train. <em>From:</em> what she called things when she described the journey. If nobody has asked her, this check is an assumption, and you should label it so.</p>
+      <p>Notice that the fourth check sends you back to a person. That is the method working. A check you cannot trace to evidence is a note to go and ask.</p>
+    </div>
+  </div>
+
+  <div class="callout source">
+    <p class="callout-title">Read this next · 6 minutes</p>
+    <p><a href="https://code.claude.com/docs/en/best-practices">Best practices for Claude Code</a>, the parts on giving the agent a way to verify its work and on writing a specification first. Then, when you have twenty minutes, Anthropic's <a href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents"><cite>Demystifying evals for AI agents</cite></a> (January 2026) for the vocabulary of tasks, graders and outcomes.</p>
+    <p>Both are a vendor describing its own product, and the first is revised often. Neither mentions customers. Read them for the mechanics, and bring the customer yourself.</p>
+  </div>
+
+  <div class="callout ask">
+    <p class="callout-title">Ask the tutor</p>
+    <p>Anything unclear? Ask. In the assignment kit, <code>/scenario</code> takes you through the three questions and writes the scenario file in your words, and <code>/review</code> walks a scenario through what an agent has built. The <a href="../tutor.html">AI tutor</a> does the first of these in any chat. The terms are in the <a href="../reference/glossary.html">glossary</a>, and the two prompts are on the <a href="../reference/cheat-sheet.html">cheat sheet</a>.</p>
+  </div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+    <h2 class="quiz-title" id="quiz-title">Check yourself</h2>
+    <p class="quiz-intro">Six questions, from memory. Two reach back to earlier lessons on purpose.</p>
+    <script type="application/json">
+{
+  "id": "lesson-5",
+  "questions": [
+    {
+      "id": "l5-q1",
+      "prompt": "Where should the expected result of a scenario check come from?",
+      "options": ["Copied from the tool's first output", "Worked out by hand from evidence", "Suggested by the agent that built", "Averaged over several runs of it"],
+      "answer": 1,
+      "why": "A check copied from the build can only confirm the build. Work out what the persona should get, by hand, before the tool exists."
+    },
+    {
+      "id": "l5-q2",
+      "prompt": "Under this course's rule, which task may you give an AI in customer work?",
+      "options": ["Play the customer in interviews", "Write quotations for the persona", "Read two thousand support tickets", "Choose which customers come first"],
+      "answer": 2,
+      "why": "The AI may gather, read, count and build. It may not be the customer, invent what a customer said, or make the choice of who comes first."
+    },
+    {
+      "id": "l5-q3",
+      "prompt": "Researchers set AI-generated 'synthetic users' beside real participants in studies they had already run. What did they advise?",
+      "options": ["Replace interviews but keep surveys", "Use them for final decisions", "Trust them over small samples", "Do not replace real-user research"],
+      "answer": 3,
+      "why": "Nielsen Norman Group found the generated feedback shallow and too favourable, and advised against using synthetic users as a replacement for research with real people."
+    },
+    {
+      "id": "l5-q4",
+      "prompt": "You hand a coding agent a scenario brief. Which instruction best keeps its guesses visible?",
+      "options": ["List what you assumed where silent", "Add any features users might like", "Make it look modern and clean", "Decide the target user for me"],
+      "answer": 0,
+      "why": "Every brief is silent somewhere, and the agent will fill the silence. Asking for the list of assumptions turns hidden guesses into questions you can take to a customer."
+    },
+    {
+      "id": "l5-q5",
+      "prompt": "From lesson 4. What does a scenario review prove?",
+      "options": ["That real customers are satisfied", "Nothing: it only finds breaks", "That the build has fit", "That the objective is met"],
+      "answer": 1,
+      "why": "A review is a cheap way to find breaks before customers do. Proof of fit comes from real customers reaching the goal."
+    },
+    {
+      "id": "l5-q6",
+      "prompt": "From lesson 3. Which of these is a feature posing as a goal?",
+      "options": ["Get home before the storm", "Know when the money arrives", "Ask a chat box anything", "Find boots in my size"],
+      "answer": 2,
+      "why": "Asking a chat box is a way of getting somewhere. Ask: to get what? The other three are results a person wants."
+    }
+  ]
+}
+    </script>
+    <p class="quiz-fallback">The quiz needs JavaScript. Without it, cover the page and answer from memory: what does each part of a scenario become in a specification and in the checks, and what may an AI not do with customers?</p>
+  </section>
+
+  <p class="meta">Sources were read on 6 December 2026. Quotations keep the spelling and punctuation of the originals. The commuter is invented. The study by Peng and colleagues is linked to its open preprint; the journal version is in <cite>Science Advances</cite> 12(36).</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="0004-does-it-fit.html"><span>Lesson 4</span>Does it fit?</a>
+    <a class="next" href="../assignments.html"><span>Next</span>The three assignments</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Scenario Design for Agentic Work: a short course for graduate students. The commuter on this page is invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

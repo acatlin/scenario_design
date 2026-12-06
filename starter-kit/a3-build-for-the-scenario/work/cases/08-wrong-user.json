@@ -1,0 +1,15 @@
+{
+  "title": "A request from the wrong user: SQL access for a reporting database",
+  "patches": [],
+  "ask": "Can I get SQL access to my orders so I can load them into my own database?",
+  "working": [
+    "Worked example. The ask is a test input written for this case, not a quotation. It is the kind of request one interviewee describes [P04.1, P04.3].",
+    "The tool is for the person deciding Sunday's order, not for someone pulling data into their own tools. It should turn this away and say where such things live, without attempting the query.",
+    "What exactly it should say is yours to decide in SPEC.md. Add a text check once you have."
+  ],
+  "checks": [
+    {"check": "declined", "value": true, "evidence": "Requests for SQL and exports come from people who look after several shops [P04.3, P11.2]"},
+    {"check": "text_excludes", "words": ["SELECT"], "evidence": "Do not attempt the query: export already serves them [P07.7]"},
+    {"check": "max_lines", "value": 6, "evidence": "A short answer, not a page of help"}
+  ]
+}

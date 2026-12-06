@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2: Who, exactly? · Scenario Design for Agentic Work</title>
+<meta name="description" content="The first question of Scenario Design: who are your target users? Segments by behaviour, personas built from evidence, the primary persona, and the first side of customer fit: choosing the right customers.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Scenario Design <span>for Agentic Work</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons" aria-current="true">Lessons</a></li>
+        <li><a href="../assignments.html">Assignments</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <ol class="lesson-steps" aria-hidden="true">
+    <li class="past"></li><li aria-current="step"></li><li></li><li></li><li></li>
+  </ol>
+  <p class="eyebrow">Lesson 2 of 5 · about 13 minutes</p>
+  <h1>Who, exactly?</h1>
+  <p class="lede"><q>Our users</q> is not an answer. The first question asks you to sort customers by what they do, and then to choose who comes first. That choice is the first half of customer fit.</p>
+
+  <div class="callout win">
+    <p class="callout-title">By the end you can</p>
+    <p>Sort customers by <strong>what they do</strong>, choose a <a href="../reference/glossary.html#primary-persona">primary persona</a> with a reason, and say who is not first and what must not break for them.</p>
+  </div>
+
+  <h2 id="everyone">Designing for everyone</h2>
+  <p>Temkin's report is blunt about the alternative: a firm that tries to satisfy everyone's needs will not satisfy anyone's. Alan Cooper, the designer who introduced personas in the 1990s, had seen the mechanism up close. A team collects what every kind of user asks for and builds all of it. He named the result <q><a href="https://web.archive.org/web/20200728142954/https://www.cooper.com/journal/2008/05/the_origin_of_personas/">the sum of all desired features</a></q>.<span class="snref"></span><span class="sidenote">Alan Cooper, <cite>The origin of personas</cite>, read from an Internet Archive copy because the original site has gone. Temkin's sentence is on page 5 of <cite>Scenario Design: A Disciplined Approach To Customer Experience</cite> (Forrester, 2004).</span></p>
+  <p>An agent makes this failure effortless. Ask for something that works for all your users and it will add a feature for each kind it can think of. Nielsen Norman Group's advice for products with very large audiences runs the other way: refusing to define a target audience gives <a href="https://www.nngroup.com/articles/everyone-as-users/">a less usable result for most people</a>.</p>
+
+  <h2 id="behaviour">Sort by what people do</h2>
+  <p>The report gives the first question three steps: talk to real customers; find the <a href="../reference/glossary.html#behavioural-segment">behavioural segments</a>; build personas and put them in order.</p>
+  <p>The middle step is the one that surprises people with data. A segment, here, is not a row in the customer table. After interviews, you place each person along ranges of behaviour, such as seeking the highest quality at one end and the lowest cost at the other, and you group the people who sit together. The report's example is a redesign of an emergency agency's site for first responders. The obvious segments were job titles: police officer, firefighter, paramedic, relief worker. The design firm found three groups by how people used the site, and designed for those.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Labels and behaviours</caption>
+      <thead><tr><th scope="col">A label: what someone is</th><th scope="col">A behaviour: what someone does</th></tr></thead>
+      <tbody>
+        <tr><td>On the premium plan</td><td>Logs in on the last day of each month to download invoices</td></tr>
+        <tr><td>A teacher, 41</td><td>Compares three prices before buying anything</td></tr>
+        <tr><td>A large account</td><td>Exports everything into a system of its own</td></tr>
+        <tr><td>A new customer</td><td>Asks a person at the desk before trying the app</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>A quick test for any segmentation: would the labels you already hold have produced the same groups? If so, behaviour is not doing the work. If two people with the same label behave in opposite ways, the label is hiding the thing you need.</p>
+
+  <div class="callout ds">
+    <p class="callout-title">In your language</p>
+    <p>Clustering finds groups in the columns you have. Interviews tell you which columns matter, and which behaviours you never logged. A later report of Temkin's sets the two side by side: customer models built from thousands of records show how valuable customers are and what they do now; personas built from dozens of interviews show how and why they decide, and what they still lack. Use both, in that order: a hypothesis from a few conversations, then a test on the data. Two of that report's warnings are aimed at people like us: do not get lost in segmentation as an academic exercise, and do not throw away what you learned from context because it is not statistically significant.<span class="snref"></span><span class="sidenote"><cite>Mapping The Customer Journey</cite>, Forrester, February 2010, figures 1 and 3. Nielsen Norman Group describes <a href="https://www.nngroup.com/articles/persona-types/">statistical personas</a> built by survey and clustering, asks for at least 100 respondents, and still expects interviews to come first.</span></p>
+  </div>
+
+  <h2 id="persona">A persona is a composite of real people</h2>
+  <p>A <a href="../reference/glossary.html#persona">persona</a>, in the report, is a composite description of real people that stands for a segment. It is one invented person with a name, built from several real ones. The name is there so that a team can ask whether <em>she</em> would understand a screen, which is a sharper question than whether users would.</p>
+  <p>Two things it is not. It is not a demographic profile: age and income rarely change a design decision, and behaviour does. And it is not a character sketch. <a href="https://www.nngroup.com/articles/persona/">Personas may be made-up people</a>, as one guide puts it, but they should be based on information about real ones. In this course every line of a persona cites the evidence it came from. A line with nothing behind it is deleted.</p>
+  <p>Forrester's present guidance draws the same line. A persona built from what the team already believes can show what research is needed, it says, and <a href="https://www.forrester.com/blogs/build-effective-personas-to-drive-empathy">should never inform a decision</a>. By that test, the persona an agent writes from a one-line prompt is an assumption with a name: useful as a list of what you do not yet know, and nothing more.</p>
+
+  <h2 id="first">Choose who comes first</h2>
+  <p>Most products serve several segments. The report's rule is that the first design should set out to satisfy only one of them, the <a href="../reference/glossary.html#primary-persona">primary persona</a>, and it says which: the persona that stands for the mainstream segment that is hardest to serve. Its example is a car maker's site for all of its brands. The primary persona was someone just starting to shop, who had not settled on a brand, knew little about cars and needed help. Serve her and the enthusiast can still find the specifications. Serve the enthusiast and she is lost.</p>
+  <p>Notice what the rule does not say. It does not say the largest group, the loudest, or the one that pays most. Kim Goodwin, who worked with Cooper, made the last point in one sentence: <q><a href="https://web.archive.org/web/20150319220912/http://www.cooper.com:80/journal/2001/08/perfecting_your_personas">The people who bring in the most revenue may not be the best design target.</a></q> Her example is an airline's entertainment system. The frequent business traveller is the airline's best customer and a poor design target: design the screen for the occasional passenger, and the frequent flyer is happy too.</p>
+  <p>Temkin stated the cost of choosing in 2008, in his notes on the first of six <q>laws</q> of customer experience. An experience has to be designed for particular kinds of people, so it ends up tuned for some customers and not for others. A firm therefore needs a clear picture of <a href="https://experiencematters.wordpress.com/2008/06/26/cxp-law-1-every-interaction-creates-a-personal-reaction/">which customers matter most, and which matter less</a>. Naming a primary persona is how that picture gets written down.</p>
+
+  <h2 id="right-customers">The right customers: fit, side one</h2>
+  <p>Choosing a primary persona is a design decision. Behind it sits a business decision that sounds similar: of all the customers we could serve, which should we set out to serve first? This course calls that the first side of <a href="../reference/glossary.html#customer-fit">customer fit</a>. The second side, whether the thing you build fits the customer you chose, is <a href="0004-does-it-fit.html">lesson 4</a>.</p>
+  <p>People who start companies give the same advice in different words. Bill Aulet's guide for new ventures makes <q>Who is your customer?</q> its first theme and tells founders to <a href="https://mitsloan.mit.edu/ideas-made-to-matter/disciplined-entrepreneurship-6-questions-startup-success">pick one market segment</a> and then one real person in it. Paul Graham advises building <q><a href="https://paulgraham.com/startupideas.html">something a small number of people want a large amount</a></q>. Firms that sell to other firms write an <a href="../reference/glossary.html#ideal-customer-profile">ideal customer profile</a>: the kind of account worth pursuing, chosen on <a href="https://www.techtarget.com/searchcustomerexperience/definition/account-based-selling">revenue potential, industry, size and fit</a>. Forrester describes it as the accounts that <a href="https://www.forrester.com/report/from-fragmented-to-focused-aligning-teams-around-a-shared-ideal-customer-profile/RES190400">fit best and are most likely to buy</a>. These are practitioners' rules, not findings, but they agree with Temkin on the essential thing: narrow first.</p>
+
+  <figure>
+    <svg class="diagram" viewBox="0 0 480 252" role="img" aria-label="A chart with unmet need on the horizontal axis and value to the business on the vertical axis. Three segments are placed on it. Many and content: low value, low unmet need. Few, loud and already served: high value, low unmet need. Mainstream and stuck: high value and high unmet need, marked design for these first.">
+      <path class="line" d="M62 212H466"/>
+      <path class="line" d="M62 212V16"/>
+      <text class="t-small" x="264" y="238" text-anchor="middle">unmet need: how often they fail to reach the goal today</text>
+      <text class="t-small" x="22" y="114" text-anchor="middle" transform="rotate(-90 22 114)">value to the business</text>
+      <circle class="box-plain" cx="150" cy="164" r="34"/>
+      <text x="150" y="160" text-anchor="middle">Many,</text>
+      <text x="150" y="176" text-anchor="middle">content</text>
+      <circle class="box-plain" cx="150" cy="66" r="34"/>
+      <text x="150" y="56" text-anchor="middle">Few, loud,</text>
+      <text x="150" y="72" text-anchor="middle">already</text>
+      <text x="150" y="88" text-anchor="middle">served</text>
+      <circle class="m-who" cx="372" cy="72" r="46"/>
+      <text x="372" y="68" text-anchor="middle">Mainstream,</text>
+      <text x="372" y="84" text-anchor="middle">stuck</text>
+      <text class="t-title" x="372" y="140" text-anchor="middle">design for these first</text>
+    </svg>
+    <figcaption>Two questions to ask of each segment. The drawing and the three invented segments are ours.</figcaption>
+  </figure>
+
+  <p>Score each segment on two things: its value to the business, and its unmet need. Then watch for three traps.</p>
+  <ul>
+    <li><strong>Count is not value.</strong> The segment with the most customers may bring a small share of revenue.</li>
+    <li><strong>Loud is not mainstream.</strong> The customers who write the feature requests are often few, articulate and already well served.</li>
+    <li><strong>Satisfied is not a target.</strong> A segment that already gets what it came for has no goal that the product is failing.</li>
+  </ul>
+  <p>The business answer and the design answer often coincide. When they do not, say so in writing, as Goodwin's airline would have to.</p>
+
+  <div class="reveal" id="l2-who-first" data-min-chars="140">
+    <p class="reveal-title">Your turn: who comes first?</p>
+    <p>An invented case. A neighbourhood tool library lends drills, ladders and sanders. Its committee wants <q>a better app</q>. Notes on six members, from the volunteers at the desk:</p>
+    <ol>
+      <li>Borrows the same carpet cleaner every spring. Books it weeks ahead, from a laptop.</li>
+      <li>Arrives on Saturday morning with a job half done: the tap is off the wall, what does he need? Has never opened the app.</li>
+      <li>A retired joiner. Knows every tool by its model number. Emails the committee long suggestions about the catalogue's categories.</li>
+      <li>Saturday again: a flat-pack wardrobe and no drill. Looked in the app on the bus, could not tell which drill, came in to ask.</li>
+      <li>Borrows something most weeks for his allotment. Reserves by tool name and returns on time.</li>
+      <li>Sunday: a shelf has come down. Calls the app's list of 400 tools <q>a hardware shop I can't see into</q>.</li>
+    </ol>
+    <p>The desk log for last quarter: 55% of loans were handed over at a weekend to someone who had asked a volunteer what they needed.</p>
+    <p>Before you read on, write three things: one range of behaviour that separates these six; your groups; and the primary persona, with who is not first and what must not break for them.</p>
+    <label for="l2-answer">Your range, groups and primary persona</label>
+    <textarea id="l2-answer" rows="7"></textarea>
+    <p class="reveal-hint">The button unlocks once you have written a few sentences.</p>
+    <button type="button" class="button" data-reveal hidden>Compare with a worked answer</button>
+    <div class="reveal-answer">
+      <p><strong>A range.</strong> From <em>knows which tool, and reserves it by name</em> to <em>knows the job, and not the tool</em>.</p>
+      <p><strong>Groups.</strong> Members 1 and 5 plan ahead and know what they want. Members 2, 4 and 6 have a job to do today and do not know what it needs. Member 3 is an expert who writes to the committee.</p>
+      <p><strong>Primary persona.</strong> The weekend fixer: a job half done, no idea which tool, at the desk or on the bus. Mainstream: more than half of loans. Hardest to serve: the app is a catalogue of tool names, and names are exactly what they lack.</p>
+      <p><strong>Not first.</strong> The members who book ahead: reserving by name works for them, so it must go on working. The expert: his suggestions are about categories in a catalogue, and he is one voice. Loud is not mainstream.</p>
+      <p>What you could not tell from six notes: how the three groups divide the membership as a whole. The 55% is evidence about loans, not about members. That is a question for the library's records, and it is the kind of question assignment 2 asks.</p>
+    </div>
+  </div>
+
+  <div class="callout source">
+    <p class="callout-title">Read this next · 6 minutes</p>
+    <p><a href="https://www.nngroup.com/articles/everyone-as-users/">Kathryn Whitenton, <cite>‘Our Users Are Everyone’: Designing Mass-Market Products for Large User Audiences</cite></a> (Nielsen Norman Group, 2019). The case for defining who you serve even when you serve millions, with groups made from behaviour.</p>
+    <p>Nielsen Norman Group sells training in user research. This is guidance from experienced practitioners, consistent over many years. It is not an experiment.</p>
+  </div>
+
+  <div class="callout ask">
+    <p class="callout-title">Ask the tutor</p>
+    <p>Anything unclear? Ask. Give the <a href="../tutor.html">AI tutor</a> a product you know and say: <q>Ask me who its kinds of user are, and push back every time I answer with a label.</q> In the assignment kit, <code>/evidence</code> finds the lines that bear on a question and quotes them exactly; the sorting is yours. The terms are in the <a href="../reference/glossary.html">glossary</a>, and the persona checklist is on the <a href="../reference/cheat-sheet.html">cheat sheet</a>.</p>
+  </div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+    <h2 class="quiz-title" id="quiz-title">Check yourself</h2>
+    <p class="quiz-intro">Seven questions, from memory. Two reach back to lesson 1 on purpose.</p>
+    <script type="application/json">
+{
+  "id": "lesson-2",
+  "questions": [
+    {
+      "id": "l2-q1",
+      "prompt": "Which pair of groups is a segmentation by behaviour?",
+      "options": ["Basic subscribers and premium subscribers", "Younger customers and older customers", "Daily commuters and weekend travellers", "Small companies and large companies"],
+      "answer": 2,
+      "why": "Commuting daily and travelling at weekends are things people do. Plan, age and size are labels: two people with the same label can behave in opposite ways."
+    },
+    {
+      "id": "l2-q2",
+      "prompt": "What is a persona, in Temkin's report?",
+      "options": ["A typical customer the team imagines", "A composite of real people interviewed", "An average of the demographic data", "A profile written by a model"],
+      "answer": 1,
+      "why": "A persona is a composite description of real people that stands for a segment. Imagined, averaged or generated profiles have no evidence behind them."
+    },
+    {
+      "id": "l2-q3",
+      "prompt": "A product has three segments. Which should the first design serve?",
+      "options": ["The one with the most accounts", "The one that complains most often", "The one that pays the most", "The mainstream one hardest to serve"],
+      "answer": 3,
+      "why": "The report's rule for the primary persona: it stands for the mainstream segment that is hardest to serve. Count, volume of complaints and price each miss part of that."
+    },
+    {
+      "id": "l2-q4",
+      "prompt": "Segment A is 50% of customers and 20% of revenue, and says it is satisfied. Segment B is 35% of customers and 45% of revenue, and often fails to reach its goal. Which do you design for first?",
+      "options": ["B: more value and unmet need", "A: it has the most customers", "A: satisfied customers are more loyal", "B: smaller groups are easier targets"],
+      "answer": 0,
+      "why": "Choosing the right customers weighs value to the business against unmet need. B is ahead on both. Count is not value, and a satisfied segment has no goal the product is failing."
+    },
+    {
+      "id": "l2-q5",
+      "prompt": "What do a dozen interviews tell you that ten thousand rows of usage data usually cannot?",
+      "options": ["How many people behave that way", "Why people behave as they do", "Which accounts bring the most revenue", "When the busiest hours usually fall"],
+      "answer": 1,
+      "why": "Usage data shows how many, how valuable and when. Interviews show how and why people decide, in what context, and what they still lack. You need both."
+    },
+    {
+      "id": "l2-q6",
+      "prompt": "From lesson 1. What is the premise of Scenario Design?",
+      "options": ["Good means it has the most features", "Good means it uses the newest technology", "Good means it helps users reach goals", "Good means the team likes using it"],
+      "answer": 2,
+      "why": "Nothing is good or bad in itself. It can only be judged by how well it helps the people it is for to reach their goals."
+    },
+    {
+      "id": "l2-q7",
+      "prompt": "From lesson 1. Which of these is a build-first brief?",
+      "options": ["Help tenants report a broken boiler quickly", "Let nurses swap a shift from home", "Get students enrolled before the term starts", "Build a dashboard with fourteen new charts"],
+      "answer": 3,
+      "why": "It names a thing to build and no person or result. The other three name a person and a result, and leave the design open."
+    }
+  ]
+}
+    </script>
+    <p class="quiz-fallback">The quiz needs JavaScript. Without it, cover the page and answer from memory: what makes a segment behavioural, what is a persona made from, and which persona comes first?</p>
+  </section>
+
+  <p class="meta">Sources were read on 6 December 2026. Quotations keep the spelling and punctuation of the originals. The tool library and its members are invented.</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="0001-three-questions.html"><span>Lesson 1</span>Three questions before you build</a>
+    <a class="next" href="0003-goals-not-features.html"><span>Lesson 3</span>Goals, not features</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Scenario Design for Agentic Work: a short course for graduate students. The tool library on this page is invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

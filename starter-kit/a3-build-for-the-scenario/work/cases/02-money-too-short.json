@@ -1,0 +1,21 @@
+{
+  "title": "Money too short: $30 to spend after this week's bills",
+  "patches": [
+    {"patch": "set_money", "in_account": 460}
+  ],
+  "ask": null,
+  "working": [
+    "Worked example. Bills this week: 140 + 186 + 104 = 430. Money to spend: 460 - 430 = 30.00.",
+    "The cheapest thing anyone could order is a minimum order of Winter spice soap: 24 x 1.50 = 36.00. Every other minimum costs more. So nothing fits in 30.00, whatever your rules.",
+    "Lavender soap, Oat and honey soap and Wooden soap dish need ordering (see case 01), so all three must wait.",
+    "total_cost is the cost of the reorder list (README, the tool contract): nothing is on it, so 0.00."
+  ],
+  "checks": [
+    {"check": "affordable", "value": false, "evidence": "Whether I can afford it [P01.8]; checks the bank before ordering [P01.7]"},
+    {"check": "money_available", "value": 30.00, "tolerance": 0.01, "evidence": "The order and the booth fee in the same week [P06.2]"},
+    {"check": "reorder_excludes", "products": ["Lavender soap", "Oat and honey soap", "Wooden soap dish"], "evidence": "Over-ordering hurts as much as running out [P08.3]"},
+    {"check": "wait_includes", "products": ["Lavender soap", "Oat and honey soap", "Wooden soap dish"], "evidence": "Say what is at risk of running out [P01.2]"},
+    {"check": "total_cost", "value": 0, "tolerance": 0.01, "evidence": "README: the tool contract"},
+    {"check": "first_line_decision", "any_of": ["afford", "pay", "money", "order"], "evidence": "The decision first [P12.4]"}
+  ]
+}

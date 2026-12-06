@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assignments · Scenario Design for Agentic Work</title>
+<meta name="description" content="Three assignments of rising difficulty on one invented case: answer the three questions from interviews, choose the right customers with usage data and measure today's fit, then have Claude Code build for the scenario and prove the fit.">
+<link rel="stylesheet" href="assets/css/course.css">
+<script src="assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="index.html">Scenario Design <span>for Agentic Work</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="index.html#lessons">Lessons</a></li>
+        <li><a href="assignments.html" aria-current="page">Assignments</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="tutor.html">AI tutor</a></li>
+        <li><a href="reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <p class="eyebrow">Assignments · 90 minutes, 3 hours, 5 hours</p>
+  <h1>Three assignments, one case</h1>
+  <p class="lede">A small company is about to build an AI chat box. Over three assignments you find out who its customers really are, decide with data which of them to serve first, and have a coding agent build for that person and prove that it fits.</p>
+
+  <div class="callout win">
+    <p class="callout-title">By the end of the three you can</p>
+    <ul>
+      <li>Replace a build-first brief with a one-page <a href="reference/glossary.html#scenario-brief">scenario brief</a> in which every claim about a customer traces to evidence.</li>
+      <li>Treat <a href="reference/glossary.html#customer-fit">customer fit</a> from both sides with data: which customers to serve first, and how well a product serves them today.</li>
+      <li>Turn a scenario into a specification and <a href="reference/glossary.html#scenario-check">scenario checks</a>, have Claude Code build to them, and show the fit with the checks and a <a href="reference/glossary.html#scenario-review">scenario review</a>.</li>
+    </ul>
+  </div>
+
+  <h2 id="case">The case</h2>
+  <p>Plumtally makes a weekly numbers service for small online shops: a dashboard of fourteen charts, a Sunday email, and an export. About 640 shops pay for it. On your first day its technical founder hands the team a brief: build <q>Ask Plumtally</q>, an AI analyst that answers any question about a shop's data with a chart. He would like to start on Monday.</p>
+  <p>You are given what a real team would have: the brief, the company's objectives, notes from customer interviews, twelve weeks of usage data, the support tickets, and one shop's own records. Plumtally, its customers and every number are invented for teaching. Nothing about the case is hidden in the lessons: the lessons use different examples on purpose.</p>
+
+  <h2 id="kit">The kit</h2>
+  <p><a class="button" href="downloads/scenario-design-kit.zip">Download the kit</a></p>
+  <p>One folder for all three assignments. Unzip it, open the folder in Claude Code, and read its <code>README.md</code>. You need Claude Code and Python 3.10 or later. Nothing else has to be installed.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>What is in the kit</caption>
+      <thead><tr><th scope="col">Folder</th><th scope="col">What it holds</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><code>world/</code></th><td>The company page, the brief, and eight interview notes with every line numbered so that you can cite it</td></tr>
+        <tr><th scope="row"><code>a1-three-questions/</code></th><td>Instructions, a rubric and six work files</td></tr>
+        <tr><th scope="row"><code>a2-right-customers-and-fit/</code></th><td>Usage data for 640 accounts, about three hundred support tickets, four more interviews, work files and a checker</td></tr>
+        <tr><th scope="row"><code>a3-build-for-the-scenario/</code></th><td>One shop's data, a first build to review, work files and a runner for your scenario cases</td></tr>
+        <tr><th scope="row"><code>.claude/</code>, <code>CLAUDE.md</code></th><td>Rules and five skills that make Claude Code a coach and a builder here, and never a stand-in for a customer</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout warn">
+    <p class="callout-title">Three rules in all three</p>
+    <ul>
+      <li><strong>The AI never plays a customer.</strong> It does not invent a person, a quotation or a number. The checkers search the notes for every quotation of five words or more.</li>
+      <li><strong>You do the judging.</strong> Which behaviour defines a segment, who comes first, which goal is key, what <q>done</q> means. Claude Code gathers, computes, builds and argues against you.</li>
+      <li><strong>Every claim has a trail.</strong> An interview line, a ticket, or a number you computed and can recompute.</li>
+    </ul>
+  </div>
+
+  <h2 id="a1">Assignment 1: three questions, answered from evidence</h2>
+  <p><strong>About 90 minutes.</strong> Read first: lessons <a href="lessons/0001-three-questions.html">1</a>, <a href="lessons/0002-who-exactly.html">2</a> and <a href="lessons/0003-goals-not-features.html">3</a>.</p>
+  <p>Before anyone writes a prompt, you answer the three questions for this product from what eight customers said, and replace the brief with one page that a team, or a coding agent, could build from.</p>
+  <ol>
+    <li>Write your own guess before you open an interview. It is not marked for being right.</li>
+    <li>Sort the eight people by what they do with the numbers, and name the <a href="reference/glossary.html#behavioural-segment">segments</a> by behaviour.</li>
+    <li>Choose the <a href="reference/glossary.html#primary-persona">primary persona</a> and write it, with evidence on every line.</li>
+    <li>List the goals you heard, sort them into three kinds, choose the <a href="reference/glossary.html#key-goal">key goal</a>, and pair each business objective with a customer goal.</li>
+    <li>Write one <a href="reference/glossary.html#scenario">scenario</a>, with the path people take today and where it breaks.</li>
+    <li>Write the one-page scenario brief, ending with what you do not know and what changed from your guess.</li>
+  </ol>
+  <p><strong>Hand in:</strong> six files and your AI log.</p>
+  <div class="table-wrap">
+    <table id="rubric-a1">
+      <caption>How assignment 1 is marked: 100 points</caption>
+      <thead><tr><th scope="col">Criterion</th><th scope="col">Points</th><th scope="col">What earns them</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Segments by behaviour</th><td>20</td><td>Ranges that describe what people do. Every interviewee placed with a line of their own. An honest answer to whether plan would have made the same groups.</td></tr>
+        <tr><th scope="row">Primary persona, argued from evidence</th><td>20</td><td>The choice is argued, and deals with the most numerous and the loudest segments. The persona is a composite with evidence on every line.</td></tr>
+        <tr><th scope="row">Goals: kinds, key goal, objectives</th><td>20</td><td>Nine or more goals in the customers' terms, sorted correctly. The key goal is a result. Each objective is paired with a goal.</td></tr>
+        <tr><th scope="row">Scenario</th><td>15</td><td>One persona, one goal, one occasion, with stakes. Today's path from the notes, with its breaks. A <q>done</q> an observer could check.</td></tr>
+        <tr><th scope="row">Scenario brief</th><td>15</td><td>One page that could replace the brief: a path, a refusal, the business reason, three honest unknowns.</td></tr>
+        <tr><th scope="row">Evidence trail and AI log</th><td>10</td><td>Every claim cites a line; quotations are exact; the log shows a place where you overruled the AI.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="a2">Assignment 2: which customers, and how well does it fit today?</h2>
+  <p><strong>About 3 hours.</strong> Read first: lessons <a href="lessons/0002-who-exactly.html">2</a> and <a href="lessons/0004-does-it-fit.html">4</a>.</p>
+  <p>Eight interviews are not a sample. Now you have twelve weeks of usage data for all 640 accounts. You test your segments against what people actually do, choose the customers to design for first, and measure how well today's product serves them. This is both sides of customer fit, with data.</p>
+  <ol>
+    <li><strong>Hypothesis before data.</strong> Write, in words, the behaviour that would mark each segment in the usage data. Do it before any code runs.</li>
+    <li><strong>Test it.</strong> Have Claude Code turn your rules into code. Size the segments by accounts, revenue, early cancellations and a one-question survey. Compare your split with a split by plan and a split by shop size.</li>
+    <li><strong>The right customers.</strong> Choose who to design for first, with numbers. Say who is second, and what must not break for the rest.</li>
+    <li><strong>Solution fit today.</strong> For your key scenario and your chosen segment, measure the <a href="reference/glossary.html#three-counts">three counts</a>: goal reached, effort, feeling.</li>
+    <li><strong>Prioritise and recommend.</strong> Place the steps of the scenario by importance and by how well they work. Write one page on what to fix first.</li>
+  </ol>
+  <p><strong>Hand in:</strong> four write-ups, your code and its outputs, and your AI log. You start from your own assignment 1, or from a one-page debrief if your instructor posts one.</p>
+  <div class="table-wrap">
+    <table id="rubric-a2">
+      <caption>How assignment 2 is marked: 100 points</caption>
+      <thead><tr><th scope="col">Criterion</th><th scope="col">Points</th><th scope="col">What earns them</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Segment rules stated before the data</th><td>15</td><td>Rules written first, about behaviour the data can show, with the interview lines behind them and what would prove them wrong.</td></tr>
+        <tr><th scope="row">Segments tested and sized</th><td>20</td><td>Every account assigned; the four numbers for each segment; an honest comparison with plan and with size; accounts that did not fit looked at, not hidden.</td></tr>
+        <tr><th scope="row">The right customers</th><td>20</td><td>A choice that weighs value, unmet need and the primary-persona rule, with numbers, and deals with the most numerous, the loudest and the most satisfied.</td></tr>
+        <tr><th scope="row">Solution fit today</th><td>20</td><td>Goal reached, effort and feeling, each measured for the target segment on the key scenario, with the limits of the evidence stated.</td></tr>
+        <tr><th scope="row">Prioritised recommendation</th><td>15</td><td>Two gaps chosen by value to customer and to company, tied to the objectives, on one page.</td></tr>
+        <tr><th scope="row">Evidence trail and AI log</th><td>10</td><td>Every number can be recomputed; every quotation is exact; the log shows a place where you overruled the AI.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="a3">Assignment 3: build for the scenario, and prove the fit</h2>
+  <p><strong>About 5 hours.</strong> Read first: lessons <a href="lessons/0004-does-it-fit.html">4</a> and <a href="lessons/0005-scenario-design-for-agents.html">5</a>.</p>
+  <p>The team is going to build something either way. Claude Code builds twice from the same shop's data: once from the feature list in the brief (that build is done for you), and once from your scenario. Then you show which one helps your persona reach her goal.</p>
+  <ol>
+    <li><strong>Review the first build.</strong> Walk your scenario through it as your persona would, and record every break.</li>
+    <li><strong>Write the specification.</strong> Who, goal, context, path, <q>done</q>, the rules in plain words, the words to keep out. Close the gaps, or the agent will close them for you.</li>
+    <li><strong>Write the scenario cases.</strong> At least eight Sundays, including the awkward ones. Work every expected result out by hand, before the tool exists.</li>
+    <li><strong>Have Claude Code build.</strong> From the specification alone. Your cases are a held-out test set: do not show them to the agent.</li>
+    <li><strong>Review and iterate.</strong> Walk the scenario through the new build, read the agent's list of assumptions, fix what breaks, run again.</li>
+    <li><strong>Report the fit.</strong> One page: checks passed first and last, steps to the goal in each build, where the agent guessed, and what only a real customer can tell you.</li>
+  </ol>
+  <p><strong>Hand in:</strong> two reviews, the specification, the cases, the tool, the results of your first and last runs, the fit report and your AI log.</p>
+  <div class="table-wrap">
+    <table id="rubric-a3">
+      <caption>How assignment 3 is marked: 100 points</caption>
+      <thead><tr><th scope="col">Criterion</th><th scope="col">Points</th><th scope="col">What earns them</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Scenario review of Build A</th><td>15</td><td>The scenario walked step by step, three questions answered at each, breaks marked with reasons, nothing she types invented.</td></tr>
+        <tr><th scope="row">Specification grounded in evidence</th><td>20</td><td>An agent could build from it without guessing about the customer. Rules precise enough to work by hand. Every item cites a line or is labelled an assumption.</td></tr>
+        <tr><th scope="row">Scenario cases worked by hand</th><td>20</td><td>Eight or more cases with the working shown and right. Checks on the decision, the money and the screen. Nothing copied from the tool.</td></tr>
+        <tr><th scope="row">Build B and the checks</th><td>10</td><td>Built from the specification alone, with the cases held back. First and last runs both handed in.</td></tr>
+        <tr><th scope="row">Review and iteration</th><td>15</td><td>The new build walked through the scenario and two harder Sundays. At least one round of break, specification, check, fix, re-run.</td></tr>
+        <tr><th scope="row">Fit report</th><td>15</td><td>One page with traceable numbers, a named place where the agent guessed, and an honest list of what is still unknown.</td></tr>
+        <tr><th scope="row">Evidence trail and AI log</th><td>5</td><td>Real citations, exact quotations, and a log that shows a place where you overruled the AI.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="claude-code">Working with Claude Code in the kit</h2>
+  <p>The kit's <code>CLAUDE.md</code> tells Claude Code how to behave: ask before telling, build exactly what your rules say, stop and ask where they are silent. Five skills come with it.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Type this</th><th scope="col">It does this</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><code>/scenario</code></th><td>Takes you through the three questions for whatever you are about to build and writes <code>SCENARIO.md</code> in your words, with every assumption listed. Copy it into your own projects.</td></tr>
+        <tr><th scope="row"><code>/evidence</code></th><td>Finds the interview lines and tickets that bear on a question and quotes them exactly. It does not conclude.</td></tr>
+        <tr><th scope="row"><code>/challenge</code></th><td>Argues against your current work from your own evidence.</td></tr>
+        <tr><th scope="row"><code>/review</code></th><td>Walks a scenario through something that has been built. It runs the build; you answer as the persona.</td></tr>
+        <tr><th scope="row"><code>/check</code></th><td>Runs the checker for the assignment you are on and assesses your work against its rubric.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Keep the <strong>AI log</strong> as you go: one row for each substantial request, and in the last column what you kept, what you changed and what you overruled. A log in which the AI was never wrong is not believable.</p>
+
+  <h2 id="ahead">A note on reading ahead</h2>
+  <p>The kit is one download, so the later folders show where the case ends up. You can look. Your mark in each assignment is for the route: the evidence behind each choice, in your own words, and the checkers test the route.</p>
+
+  <div class="callout ask">
+    <p class="callout-title">Stuck?</p>
+    <p>Ask. In the kit, <code>/challenge</code> will tell you which link in your reasoning is weakest, and <code>/check</code> will say what is unfinished. The <a href="tutor.html">AI tutor</a> gives you a practice run on a different brief. The templates are on the <a href="reference/cheat-sheet.html">cheat sheet</a>.</p>
+  </div>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="lessons/0005-scenario-design-for-agents.html"><span>Back</span>Lesson 5</a>
+    <a class="next" href="tutor.html"><span>Next</span>The AI tutor</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Scenario Design for Agentic Work: a short course for graduate students. Plumtally, its customers and its numbers are invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>
