@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3: Goals, not features · Scenario Design for Agentic Work</title>
+<meta name="description" content="The second question of Scenario Design: what are their key goals? How to tell a goal from a feature, a task and a company objective, the three kinds of goal, and how to write a scenario with a checkable done.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Scenario Design <span>for Agentic Work</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons" aria-current="true">Lessons</a></li>
+        <li><a href="../assignments.html">Assignments</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <ol class="lesson-steps" aria-hidden="true">
+    <li class="past"></li><li class="past"></li><li aria-current="step"></li><li></li><li></li>
+  </ol>
+  <p class="eyebrow">Lesson 3 of 5 · about 12 minutes</p>
+  <h1>Goals, not features</h1>
+  <p class="lede">Nobody opens a product in order to use its features. They open it to get something done. The second question asks what, precisely enough to rule designs out.</p>
+
+  <div class="callout win">
+    <p class="callout-title">By the end you can</p>
+    <p>Tell a <strong>goal</strong> from a feature, a task and a company objective, and write a <a href="../reference/glossary.html#scenario">scenario</a> whose <q>done</q> an observer could check.</p>
+  </div>
+
+  <h2 id="objectives">Customers rarely want what the plan says</h2>
+  <p>Temkin's report has a dry line about this: customers do not often have goals such as being exposed to brand messages, or being cross-sold. People arrive wanting to do something: choose a gift, compare two prices, get help with a fault.<span class="snref"></span><span class="sidenote"><cite>Scenario Design: A Disciplined Approach To Customer Experience</cite>, Forrester, 2004, page 4. The premise it follows from is in <a href="https://www.forrester.com/press-newsroom/forrester-introduces-a-disciplined-approach-to-customer-experience">Forrester's announcement of the report</a>: an experience is measured by how well it helps customers meet their goals.</span></p>
+  <p>The first confusion to clear is between what the business wants and what the customer wants. A <a href="../reference/glossary.html#business-objective">business objective</a> is a number the organisation is trying to move. A <a href="../reference/glossary.html#customer-goal">customer goal</a> is a result a person is trying to reach. They are different things, and the useful move is to connect them: for each objective, name the customer goal that would produce it if customers reached it.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Three objectives of an invented online shop, and the customer goals behind them</caption>
+      <thead><tr><th scope="col">The business wants</th><th scope="col">Which happens when a customer can</th></tr></thead>
+      <tbody>
+        <tr><td>A fifth fewer calls to the help line</td><td>Find out where the parcel is without phoning</td></tr>
+        <tr><td>Fewer returns</td><td>Choose the size that will fit</td></tr>
+        <tr><td>More repeat orders</td><td>Order again what they had last time, in a moment</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>If you cannot find a customer goal behind an objective, the objective will be hard to reach by building things. If you cannot find an objective behind a customer goal, you will struggle to get the work paid for. The report's rule for ranking follows: customer goals that also move a business objective come first.</p>
+
+  <h2 id="kinds">Three kinds of goal</h2>
+  <p>Ask people what they want and you will collect a mixed list: wishes, results and requests for particular features. The report sorts them into three kinds, and the sorting is the most reusable tool in this lesson.</p>
+
+  <figure>
+    <svg class="diagram" viewBox="0 0 480 214" role="img" aria-label="Three kinds of goal on a ladder, for an invented commuter. At the top, aspirational: a lasting wish; her example is never be the one who is late. In the middle and highlighted, tactical: the result wanted this time; know whether I will make my connection. Design for this one. At the bottom, implementation-specific: a result tied to one route; see the live departures board.">
+      <rect class="box-plain" x="1" y="6" width="478" height="58" rx="6"/>
+      <text class="t-title" x="14" y="29">Aspirational</text>
+      <text class="t-small" x="14" y="48">a lasting wish</text>
+      <text x="196" y="40">Never be the one who is late</text>
+      <rect class="m-goal" x="1" y="78" width="478" height="58" rx="6"/>
+      <text class="t-title" x="14" y="101">Tactical</text>
+      <text class="t-small" x="14" y="120">the result wanted this time</text>
+      <text x="196" y="104">Know whether I will make</text>
+      <text x="196" y="121">my connection</text>
+      <rect class="box-plain" x="1" y="150" width="478" height="58" rx="6"/>
+      <text class="t-title" x="14" y="173">Implementation-specific</text>
+      <text class="t-small" x="14" y="192">a result tied to one route</text>
+      <text x="196" y="184">See the live departures board</text>
+    </svg>
+    <figcaption>One commuter, three kinds of goal. Design for the middle one. The three kinds are the report's; the commuter and the drawing are ours.</figcaption>
+  </figure>
+
+  <ul>
+    <li>An <a href="../reference/glossary.html#aspirational-goal">aspirational goal</a> explains why the person cares. It is too wide to design for: a hundred products could serve it.</li>
+    <li>An <a href="../reference/glossary.html#implementation-specific-goal">implementation-specific goal</a> is what people usually ask for, because they describe the route they already know. Design for it and you have accepted their design.</li>
+    <li>A <a href="../reference/glossary.html#tactical-goal">tactical goal</a> is the result the person wants from this use, with the route left open. This is the one to design for. The <a href="../reference/glossary.html#key-goal">key goal</a> is one tactical goal of the primary persona.</li>
+  </ul>
+  <p>Temkin was still making the point twenty years later, as advice about feedback: people <a href="https://humanityatscale.substack.com/p/dont-give-customers-and-employees">name problems far better than they design remedies</a>, and those who speak up may not stand for everyone else. A request tells you where it hurts. It is weak evidence about the cure, and weaker about how many others feel the same.</p>
+  <p>A goal is also not a <a href="../reference/glossary.html#task">task</a>. The report's example is a shopper studying the specifications of big-screen televisions, who may not be buying a television at all: she is working out which DVD player to buy. Optimise the specification page for the task and you miss what she came for. The Forrester analyst Ron Rogowski put the rule in ten words: <q><a href="https://uxmag.com/articles/scenario-design-unifies-the-splinternet-experience">Focus on specific goals, not the tasks involved to get there.</a></q></p>
+
+  <div class="callout ds">
+    <p class="callout-title">In your language</p>
+    <p>The goal is the target variable. A feature request is a proxy label: cheap to collect, because people volunteer it, correlated with the target, and not the target. You know what happens to a model trained on the proxy. The analogy breaks here: you cannot look the true label up. You find it by asking what the feature is for, and by watching what the person does next.</p>
+  </div>
+
+  <h2 id="scenario">A scenario: one persona, one goal, one occasion</h2>
+  <p>A goal on its own is still too loose to build from. <q>Know whether I will make my connection</q> means one thing at a desk with ten minutes to spare and another on a late train with a phone in one hand. A <a href="../reference/glossary.html#scenario">scenario</a>, as this course uses the word, pins the goal to an occasion. It has six parts.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>A scenario for the invented commuter</caption>
+      <thead><tr><th scope="col">Part</th><th scope="col">It says</th><th scope="col">Example</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Who</th><td>The primary persona</td><td>A commuter who changes trains at the same junction every weekday</td></tr>
+        <tr><th scope="row">Goal</th><td>The key goal</td><td>Know whether I will make my connection</td></tr>
+        <tr><th scope="row">Context</th><td>When, where, on what, with how long, and what is at stake</td><td>On the first train, running six minutes late, phone in one hand, four minutes from the junction. The next connection is forty minutes later</td></tr>
+        <tr><th scope="row">Trigger</th><td>What sets it off</td><td>The guard announces the delay</td></tr>
+        <tr><th scope="row">Today</th><td>The steps taken now, and where the path breaks</td><td>Opens the app; sees ticket offers; finds live departures; picks the junction from a list; scans a board of thirty trains; finds hers; no word on whether it will wait. Break</td></tr>
+        <tr><th scope="row">Done</th><td>What an observer would see</td><td>Before the train stops she knows whether the connection will wait, which platform to run to, and what to take if it has gone</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Notice what the scenario has already decided. A phone, one hand and four minutes rule out anything that needs typing. A missed connection that costs forty minutes makes <q>what do I do instead</q> part of the goal. None of that is in the sentence <q>add live departures to the app</q>.</p>
+  <p>The shape is not peculiar to this course. Nielsen Norman Group builds its scenarios from five similar elements: an actor, a motivator, an intention, an action and a resolution, with <a href="https://www.nngroup.com/articles/scenario-mapping-personas/">a specific persona as the actor</a>.</p>
+  <p>Two rules keep a scenario honest. There is no solution inside it: it describes her, not your design. And <q>done</q> is something you could see, not a feeling. <q>She feels informed</q> cannot be checked. <q>She knows the platform before the doors open</q> can, and in <a href="0005-scenario-design-for-agents.html">lesson 5</a> each clause of <q>done</q> becomes a check that an agent's build must pass.</p>
+  <p>Rogowski's article sets the goal in a wider frame: <q><a href="https://uxmag.com/articles/scenario-design-unifies-the-splinternet-experience">Put the goals in broad context</a></q>, it advises, and it names the tool, a <a href="../reference/glossary.html#journey-map">customer journey map</a>, which sets out all the steps of a process such as researching and buying a product. A scenario is one stretch of that map at full magnification. Forrester's current definition says where the map stops: a journey ends only when the customer has accomplished the goal, which is rarely the moment they leave your screen (<cite>What Journeys Really Are</cite>, 2024: a report for its clients, so not linked).</p>
+  <p>Temkin's own later version is the quickest way to find the edges of a scenario. In 2014 he reduced what he called customer journey thinking to <a href="https://experiencematters.wordpress.com/2014/05/07/five-questions-that-drive-customer-journey-thinking/">five questions</a>. The first two you know: who is the customer, and what is their real goal? The next two widen the view: what did the customer do just before, and what will they do just afterwards? He says to ask each of those three times. The fifth asks what will make the customer happy. For the commuter, <em>before</em> is the guard's announcement and <em>afterwards</em> is the run to the platform. Neither happens inside the app, and both decide what the app has to say.</p>
+
+  <div class="reveal" id="l3-goal-and-done" data-min-chars="140">
+    <p class="reveal-title">Your turn: find the goal, write the done</p>
+    <p>An invented request:</p>
+    <blockquote>
+      <p>Add an online pharmacy to our site: a product search, filters by animal and by brand, and a basket. Owners keep asking for a way to order medicines online, and we want to sell more of our own-brand supplements.</p>
+      <footer>Practice manager, a veterinary clinic</footer>
+    </blockquote>
+    <p>What the clinic can tell you: eight in ten medicine requests are repeats of a prescription the same animal already has. Owners ring in their lunch break, when the lines are busiest. If the medicine is not collected within two days, some animals run out.</p>
+    <p>Before you read on, write three things. (1) Label each of these as feature, task, business objective or customer goal: <em>filters by brand</em>; <em>sell more supplements</em>; <em>read out the prescription number over the phone</em>; <em>have the next month's tablets before these run out</em>. (2) The key goal, in the owner's terms. (3) A <q>done</q> you could observe.</p>
+    <label for="l3-answer">Your labels, goal and done</label>
+    <textarea id="l3-answer" rows="7"></textarea>
+    <p class="reveal-hint">The button unlocks once you have written a few sentences.</p>
+    <button type="button" class="button" data-reveal hidden>Compare with a worked answer</button>
+    <div class="reveal-answer">
+      <p><strong>1. Labels.</strong> Filters by brand: a feature. Sell more supplements: a business objective. Reading out the prescription number: a task, a step someone performs today. Having next month's tablets before these run out: a customer goal, and a tactical one.</p>
+      <p><strong>2. Key goal.</strong> <q>Get my animal's usual medicine before it runs out, without ringing in my lunch break.</q> It is a result, it says nothing about search or baskets, and both halves rest on something the clinic told us.</p>
+      <p><strong>3. Done.</strong> In under a minute, on her phone, the owner has asked for the repeat and has been told which day it will be ready to collect. You could watch that happen and time it.</p>
+      <p>Now look back at the request. A search with filters serves someone browsing a catalogue. Eight in ten requests are from someone who knows exactly what they want: the same again. And the supplements objective has no customer goal behind it yet. That does not make it wrong. It makes it a question to ask an owner.</p>
+    </div>
+  </div>
+
+  <div class="callout source">
+    <p class="callout-title">Read this next · 4 minutes</p>
+    <p><a href="https://uxmag.com/articles/scenario-design-unifies-the-splinternet-experience">Ron Rogowski, <cite>Scenario Design Unifies The Splinternet Experience</cite></a> (UX Magazine, 2012), the section headed <q>What are their goals?</q>. Short, and it shows where journey maps fit.</p>
+    <p>If you know Jobs to Be Done, you will recognise the family resemblance: a job is close to a tactical goal seen from the customer's side. The sibling course has a <a href="https://acatlin.github.io/pm_designthinking/lessons/0006-jobs-to-be-done.html">lesson on it</a>. It is optional background, not needed here.</p>
+  </div>
+
+  <div class="callout ask">
+    <p class="callout-title">Ask the tutor</p>
+    <p>Anything unclear? Ask. Give the <a href="../tutor.html">AI tutor</a> a list of things your users have asked for and say: <q>Make me sort these into aspirational, tactical and implementation-specific, one at a time, and do not tell me the answers.</q> The three kinds are in the <a href="../reference/glossary.html#tactical-goal">glossary</a>, and the scenario template is on the <a href="../reference/cheat-sheet.html">cheat sheet</a>.</p>
+  </div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+    <h2 class="quiz-title" id="quiz-title">Check yourself</h2>
+    <p class="quiz-intro">Seven questions, from memory. Two reach back to earlier lessons on purpose.</p>
+    <script type="application/json">
+{
+  "id": "lesson-3",
+  "questions": [
+    {
+      "id": "l3-q1",
+      "prompt": "A rail operator is designing its app for commuters. Which of these is a tactical goal?",
+      "options": ["Never feel anxious about being late", "See the live departures board first", "Know whether I'll make my connection", "Raise the operator's monthly app usage"],
+      "answer": 2,
+      "why": "A tactical goal is the result wanted from this use. Never feeling anxious is aspirational. Seeing the departures board is implementation-specific: a result tied to one route. Raising app usage is the operator's objective, not a commuter's goal."
+    },
+    {
+      "id": "l3-q2",
+      "prompt": "A customer is reading the specifications of three laptops. What should you find out before you design for that?",
+      "options": ["Which result the reading is for", "Which specification they read the longest", "Which laptop the company prefers sold", "Which page layout looks most modern"],
+      "answer": 0,
+      "why": "Reading specifications is a task. The goal is the decision it serves. The report's own example is a shopper reading television specifications in order to choose a DVD player."
+    },
+    {
+      "id": "l3-q3",
+      "prompt": "Which of these is a business objective and not a customer goal?",
+      "options": ["Find out when my parcel arrives", "Get the right size first time", "Pay the bill without a login", "Cut support calls by a fifth"],
+      "answer": 3,
+      "why": "Only the business wants fewer support calls. The other three are results a customer wants."
+    },
+    {
+      "id": "l3-q4",
+      "prompt": "A shop wants fewer returns. Which customer goal, if reached, would produce that objective?",
+      "options": ["Return an item without a receipt", "Choose the size that will fit", "See more products on each page", "Read the brand's story before buying"],
+      "answer": 1,
+      "why": "Translate each objective into the customer goal that produces it. A customer who chooses the right size has no reason to send the item back."
+    },
+    {
+      "id": "l3-q5",
+      "prompt": "Which 'done' could an observer check?",
+      "options": ["She feels confident about the whole process", "She has a much better experience overall", "She holds a paid confirmation in minutes", "She finds the new design quite intuitive"],
+      "answer": 2,
+      "why": "A confirmation in hand, within a time, can be seen and timed. Confidence, a better experience and intuitiveness are feelings: ask what she would have in hand."
+    },
+    {
+      "id": "l3-q6",
+      "prompt": "From lesson 2. What makes a segment behavioural?",
+      "options": ["Its members pay the same price", "Its members share an age band", "Its members hold the same title", "Its members do the same things"],
+      "answer": 3,
+      "why": "A behavioural segment groups people by what they do: when, where, and what happens next. Price, age and title are labels."
+    },
+    {
+      "id": "l3-q7",
+      "prompt": "From lesson 1. With no evidence about customers, who does a team tend to design for?",
+      "options": ["People much like the team itself", "People who complain the most often", "People with the least technical skill", "People who pay the highest prices"],
+      "answer": 0,
+      "why": "Self-referential design: without insight into customers, team members assume that users' needs and preferences are like their own."
+    }
+  ]
+}
+    </script>
+    <p class="quiz-fallback">The quiz needs JavaScript. Without it, cover the page and answer from memory: what are the three kinds of goal, which one do you design for, and what are the six parts of a scenario?</p>
+  </section>
+
+  <p class="meta">Sources were read on 6 December 2026. Quotations keep the spelling and punctuation of the originals. The shop, the commuter and the veterinary clinic are invented.</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="0002-who-exactly.html"><span>Lesson 2</span>Who, exactly?</a>
+    <a class="next" href="0004-does-it-fit.html"><span>Lesson 4</span>Does it fit?</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Scenario Design for Agentic Work: a short course for graduate students. The shop, the commuter and the veterinary clinic on this page are invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

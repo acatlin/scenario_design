@@ -1,0 +1,21 @@
+{
+  "title": "The plain Sunday: nothing unusual, the email has just arrived",
+  "patches": [],
+  "ask": null,
+  "working": [
+    "Worked example. These checks hold under any reasonable rules, so they do not test yours: add checks for the units, the total and the yes or no, worked out by hand under your own rules.",
+    "Lavender soap: 30, 28, 34, 32 sold in the last four weeks, about 31 a week or 4.4 a day. 30 on the shelf lasts about 7 days. The supplier takes 14. Order.",
+    "Oat and honey soap: about 21 a week, 3 a day. 12 on the shelf lasts 4 days against 14. Order.",
+    "Wooden soap dish: about 5 a week. 9 on the shelf lasts about 13 days; the supplier takes 21. Order.",
+    "Charcoal soap (70 on the shelf, about 8 a week), Rosemary shampoo bar (52, about 7), Shaving soap tin (41, about 3) and Goat milk soap (40, about 6) each last six weeks or more, more than twice any sensible threshold. Do not order.",
+    "The same holds if you use 6, 8 or 12 weeks of sales instead of 4."
+  ],
+  "checks": [
+    {"check": "reorder_includes", "products": ["Lavender soap", "Oat and honey soap", "Wooden soap dish"], "evidence": "Just tell me what to buy tomorrow [P01.8]; she runs out [P01.2, P01.5]"},
+    {"check": "reorder_excludes", "products": ["Charcoal soap", "Rosemary shampoo bar", "Shaving soap tin", "Goat milk soap"], "evidence": "Over-ordering ties up cash [P08.3, P01.6]"},
+    {"check": "text_excludes", "words": ["SKU", "sell-through", "velocity", "run rate"], "evidence": "I don't know the words you use [P01.9]"},
+    {"check": "first_line_decision", "any_of": ["order", "buy"], "evidence": "The decision first: she needed what to do [P12.4]"},
+    {"check": "max_lines", "value": 20, "evidence": "One phone screen [P01.1, P03.7]; tighten this to your SPEC"},
+    {"check": "max_line_length", "value": 48, "evidence": "Phone width [P03.7]; tighten this to your SPEC"}
+  ]
+}

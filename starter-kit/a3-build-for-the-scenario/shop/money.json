@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-12-06",
+  "in_account": 1135.0,
+  "bills_due_this_week": [
+    {
+      "what": "Craft fair stall for Saturday 12 December",
+      "amount": 140.0,
+      "due": "2026-12-07"
+    },
+    {
+      "what": "Courier account",
+      "amount": 186.0,
+      "due": "2026-12-09"
+    },
+    {
+      "what": "Card and website fees",
+      "amount": 104.0,
+      "due": "2026-12-10"
+    }
+  ]
+}

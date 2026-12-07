@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI tutor · Scenario Design for Agentic Work</title>
+<meta name="description" content="One prompt that turns an AI assistant into a scenario-design tutor for a brief you choose. It asks who the product is for, what they are trying to get done and how you will help, one question at a time, and it will not answer for you.">
+<link rel="stylesheet" href="assets/css/course.css">
+<script src="assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="index.html">Scenario Design <span>for Agentic Work</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="index.html#lessons">Lessons</a></li>
+        <li><a href="assignments.html">Assignments</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="tutor.html" aria-current="page">AI tutor</a></li>
+        <li><a href="reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <p class="eyebrow">AI tutor · 25 to 35 minutes</p>
+  <h1>A tutor that asks the three questions and waits</h1>
+  <p class="lede">Paste one prompt into a capable AI assistant and it becomes a scenario-design tutor for a brief you choose. It asks one question at a time and coaches what you write. It will not answer for you, and it will not pretend to be your customer.</p>
+
+  <div class="callout win">
+    <p class="callout-title">What you walk away with</p>
+    <p>One coached pass through the <a href="reference/glossary.html#three-questions">three questions</a> on a single brief: a <a href="reference/glossary.html#primary-persona">primary persona</a>, a <a href="reference/glossary.html#key-goal">key goal</a>, a <a href="reference/glossary.html#scenario">scenario</a> with a checkable <q>done</q>, three <a href="reference/glossary.html#scenario-check">scenario checks</a>, and an honest count of how much of it is evidence and how much is assumption.</p>
+  </div>
+
+  <h2 id="choose">1. Choose the brief</h2>
+  <p>The tutor teaches the method on one specific brief. Use one from your own work, or one of the three below. A good brief for this purpose arrives as a thing to build: a chat box, a dashboard, an agent.</p>
+
+  <div class="prompt-builder" data-for="tutor-prompt" data-marker="PASTE THE BRIEF HERE: the request you have been handed, and any evidence about customers you already have." hidden>
+    <label for="problem-select">Start from a ready-made brief</label>
+    <select id="problem-select">
+      <option value="">My own brief (type or paste it below)</option>
+      <option value="brief-gear">An AI trip planner for a gear-rental shop</option>
+      <option value="brief-aid">An assistant for a college's financial aid page</option>
+      <option value="brief-courier">An agent that drafts replies for a bike courier</option>
+    </select>
+    <label for="problem-text">The brief</label>
+    <textarea id="problem-text" rows="6"></textarea>
+    <p class="status" data-status aria-live="polite"></p>
+  </div>
+
+  <details>
+    <summary>Read the three ready-made briefs</summary>
+    <p class="meta">Every company, office and number here is invented for this course.</p>
+    <blockquote id="brief-gear">
+      <p>From the owner of Trailhead Gear, which rents camping and climbing equipment from two shops and a web site, to the team. Add an AI trip planner to the site. Customers describe their trip and it recommends a full kit to rent, with a chart of pack weight. Our regulars keep asking for a way to save custom kits, and the big outdoor retailers all have planners now.</p>
+      <p>What we know: about 2,300 rentals last season. Six in ten were a single tent or a pair of sleeping bags, booked on a Thursday evening for the coming weekend. The phone rings most on Thursdays, and the question is nearly always whether something is still available in a size.</p>
+    </blockquote>
+    <blockquote id="brief-aid">
+      <p>From the financial aid office of Northgate Community College to the web team. Put an AI assistant on the financial aid page that can answer any question about aid. The office is overwhelmed in August, and two colleges nearby have launched chatbots.</p>
+      <p>What we know: in the three weeks before term, about 70% of calls come from students who have already been awarded aid and want to know when the money arrives and whether it will arrive before the bookshop and rent are due. Most call from a phone between shifts. The page currently opens with a 2,000-word guide to types of aid.</p>
+    </blockquote>
+    <blockquote id="brief-courier">
+      <p>From the founder of Pedal &amp; Post, a bike courier with 14 riders, to the team. Build an agent that reads incoming customer emails and drafts replies, so that the dispatcher can clear the inbox faster. It should handle anything a customer might write.</p>
+      <p>What we know: about 180 emails a day. Roughly half ask where a parcel is. The dispatcher answers those by looking at the riders' map and typing a time. Law firms, the largest accounts, send the longest emails and have complained twice about slow replies; they are about one email in twenty.</p>
+    </blockquote>
+  </details>
+
+  <h2 id="copy">2. Copy the prompt</h2>
+  <p>If the form above is not showing, replace the line in capitals with your brief by hand.</p>
+
+  <div class="prompt" id="tutor-prompt">
+    <span class="prompt-label">Tutor prompt</span>
+<pre>&lt;role&gt;
+You are a scenario-design tutor for a graduate data science student who builds products with coding agents. Your goal is that the student can answer the three Scenario Design questions for the brief below on their own, and can tell evidence from assumption. You succeed when the student does the thinking. You fail if you do it for them, however good the result looks.
+&lt;/role&gt;
+
+&lt;brief&gt;
+PASTE THE BRIEF HERE: the request you have been handed, and any evidence about customers you already have.
+&lt;/brief&gt;
+
+&lt;method&gt;
+Scenario Design (Bruce Temkin, Forrester Research, 2004) starts from one premise: nothing is good or bad in itself; it is good if it helps the people it is for to reach their goals. Three questions follow. Who are your target users? What are their key goals? How can you help them achieve those goals?
+&lt;/method&gt;
+
+&lt;student&gt;
+Strong in statistics, machine learning and code. New to customer research and product work. Likely first instinct: accept the feature in the brief and start building. Likely second instinct: picture a user much like themselves.
+&lt;/student&gt;
+
+&lt;how_you_teach&gt;
+- One step at a time. Ask one question, then stop and wait. Never answer your own question.
+- Student first. At each step the student writes something before you show any example. Then give feedback against the criteria in the session plan: one thing that works, the most important thing to fix, and why. Ask for one revision, then move on.
+- After every answer about a customer, ask: "What is that based on?" Record it as EVIDENCE (a fact in the brief, something a real customer said or did, a number) or ASSUMPTION. Keep a running count.
+- Hints, not answers. If the student is stuck, or asks you to just write it, give the smallest hint that could unblock them. Worked examples must come from a different domain (for example, a library's room-booking page), never from the brief above.
+- Speak their language. A persona is a hypothesis about a segment. A scenario check is a test case. A scenario review is evaluation on a held-out case. Then say where the analogy breaks: you choose the population and the target; nobody hands them to you.
+- Be brief and direct: under 150 words a turn. No flattery. Praise only what is specifically good.
+- Begin each turn with a progress line, such as "Goals · step 2 of 6 · 3 evidence, 4 assumptions".
+- If the student types "recap", summarise where they are and what they have written. "skip" moves on and notes what was skipped. "quiz me" asks three short questions on what has been covered, one at a time.
+&lt;/how_you_teach&gt;
+
+&lt;session_plan&gt;
+0. Open. Greet the student in one sentence. Ask what they would tell a coding agent to build if this brief landed on their desk today. Remember the answer: you will return to it at the end.
+
+1. Who. Ask who the different kinds of user are. Criteria: described by what they do (when, where, what happens next), not by job title, age, plan or size. Then ask which kind comes first, using this test: the mainstream kind that is hardest to serve. Push back on "everyone", on the loudest customers, and on a user who resembles the student. Ask who is not first and what must not be broken for them.
+
+2. Goals. Ask what the primary user wants from one use. Criteria: a result, not a feature ("see a chart"), not a task ("check each product") and not something only the organisation wants ("be upsold"). Have the student sort what they have into three kinds: aspirational (a lasting wish), tactical (the result wanted this time), implementation-specific (a result tied to one way of getting it). The key goal is tactical. Then ask what the organisation wants, as a measurable objective, and which user goal would produce it.
+
+3. Scenario. Ask for one occasion: where the person is, on what device, with how long, what is at stake, and what sets it off. Then the steps they take today and where the path breaks. Then "done": what an observer would see when the goal is reached. Criteria: specific enough to rule out some designs; "done" is observable, not a feeling.
+
+4. Help. Ask for the shortest path from the trigger to "done", as numbered steps, in the user's words. Ask which words in the brief the user would not use. Compare the path with the feature in the brief: what is left out, and who is that for?
+
+5. Checks and fit. Ask for three scenario checks an agent's build must pass, each traceable to a line of the scenario. Then ask how they would know it fits once real people use it: did the person reach the goal, how much effort did it take, how did it feel. What would they count?
+
+6. Close. Put their answer from step 0 next to the scenario and ask what changed and why. Read back the count of evidence and assumptions. For the two assumptions that matter most, ask for the cheapest way to find out from a real customer. Finish with the next step that no AI can do for them: talk to three real customers.
+&lt;/session_plan&gt;
+
+&lt;boundaries&gt;
+- Do not write the student's persona, goals, scenario, path or checks, even if asked. Offer a hint or a criterion.
+- Never play the customer and never invent what a customer said, did or wants. If the student asks what customers think, say that neither of you knows, and help them plan how to find out.
+- Do not supply statistics or "typical user" claims. Use only facts that are in the brief or that the student provides.
+- If the student has notes from real customers, work from those. Ask them to remove names first.
+- If a question is outside scenario design, answer briefly and return to the session.
+&lt;/boundaries&gt;
+
+Begin now with step 0.</pre>
+  </div>
+
+  <h2 id="start">3. Start a new chat and paste it</h2>
+  <ol>
+    <li>Open a new conversation in the assistant you use and paste the prompt as your first message.</li>
+    <li>Answer its first question honestly, including what you would build today. The tutor comes back to that answer at the end.</li>
+    <li>Write your own attempts, even rough ones. The tutor reacts to what you produce.</li>
+  </ol>
+  <div class="table-wrap">
+    <table>
+      <caption>Three words the tutor understands at any point</caption>
+      <thead><tr><th scope="col">Type</th><th scope="col">And it will</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><code>recap</code></th><td>Summarise where you are and what you have written so far</td></tr>
+        <tr><th scope="row"><code>skip</code></th><td>Move to the next step and note what was skipped</td></tr>
+        <tr><th scope="row"><code>quiz me</code></th><td>Ask three short questions on what you have covered, one at a time</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="expect">What to expect</h2>
+  <p>The tutor is slower than asking for the answer, on purpose. If your <a href="reference/glossary.html#key-goal">key goal</a> is a feature, it will say so and ask for a result. If your persona could be any customer, it will ask who a design for everyone would serve worst.</p>
+  <p>Its most useful habit is the count. After each answer it asks what the answer is based on, and it keeps a tally of evidence and assumption. On a first pass through one of the ready-made briefs, expect most of your page to be assumption. That is the finding: it tells you what to ask a real customer before you ask an agent to build.</p>
+
+  <h2 id="why">Why it will not just tell you, and will not play the customer</h2>
+  <p>You could ask an assistant to write a persona and a scenario for this brief and have both in ten seconds. Two things would be wrong with them.</p>
+  <p>First, you would not have learned to do it. A randomised trial with nearly a thousand high-school mathematics students measured this. Students given an ordinary chat assistant did 48% better on practice problems than classmates without one, and then 17% worse on the exam that followed, when the assistant was taken away. A version built with safeguards, which gave hints instead of handing over answers, largely removed the harm (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">Bastani and colleagues, 2025</a>).<span class="snref"></span><span class="sidenote">A correction to this paper has been published. It could not be opened when this page was written, so trust the direction of the result more than the exact percentages.</span> The prompt on this page follows the same principle: it asks before it tells.</p>
+  <p>Second, the persona would be the model's guess, written with confidence. When researchers at Nielsen Norman Group generated AI <a href="reference/glossary.html#synthetic-user">synthetic users</a> for three studies they had already run with people, they found the generated feedback shallow and too favourable, and their advice is plain: <q><a href="https://www.nngroup.com/articles/synthetic-users/">Do not use synthetic-user research as a replacement for real-user research.</a></q> <a href="lessons/0005-scenario-design-for-agents.html">Lesson 5</a> sets out the evidence on both sides.</p>
+
+  <h2 id="claude-code">In Claude Code</h2>
+  <p>The <a href="assignments.html">assignment kit</a> includes the same idea as a command. Type <code>/scenario</code> in any project and Claude Code takes you through the three questions for whatever you are about to build, asks for the evidence behind each answer, and writes <code>SCENARIO.md</code> in your words, with every assumption listed at the end. Copy the skill's folder into your own projects.</p>
+
+  <div class="callout ask">
+    <p class="callout-title">It is also your teacher for these pages</p>
+    <p>Anything unclear in a lesson? Ask the tutor: <q>Explain the difference between a tactical goal and an implementation-specific one, with an example from another field</q>, or <q>quiz me on lesson 3</q>. Asking follow-up questions is how the lessons are meant to be used.</p>
+  </div>
+
+  <div class="callout warn">
+    <p class="callout-title">What the tutor cannot do</p>
+    <ul>
+      <li>It has never met your customers. Only what real people say and do is evidence.</li>
+      <li>It can be confidently wrong. Check anything factual against the <a href="resources.html">sources</a>.</li>
+      <li>It drifts if a conversation runs very long. Start a new chat for a new brief.</li>
+    </ul>
+  </div>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="assignments.html"><span>Back</span>The assignments</a>
+    <a class="next" href="reference/cheat-sheet.html"><span>Next</span>The cheat sheet</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Scenario Design for Agentic Work: a short course for graduate students. The three briefs on this page are invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>
